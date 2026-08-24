@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Handmade textile stop-motion doll style, cozy crafted character, knitted yarn, felt, visible stitching, slight handmade asymmetry, warm miniature set, soft cinematic stop-motion lighting, tactile materials, charming imperfections, premium craft photography, not glossy vinyl, not mass-produced plastic.
+
+Create a 3:4 vertical cover card image of a neutral demo handmade doll named "Zuzu Stitch", a small knitted pixie creature with a soft yarn hat, button-like embroidered eyes, felt cheeks, and tiny stitched shoes. Place it on a miniature wooden floor with warm window light and soft shadows. The image should look like a handcrafted stop-motion character style library cover, clean and premium, no text.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked characters, no plastic material, no perfect factory symmetry, no horror doll feeling, no dirty fabric, no clutter.
+
+Aspect ratio: 3:4. Output exactly that composition.

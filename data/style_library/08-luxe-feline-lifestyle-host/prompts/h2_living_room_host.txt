@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic luxe feline lifestyle host, cream living-room set, realistic cat anatomy and fur, soft editorial social-commerce lighting, marble side table, neutral unbranded product presentation.
+
+Create a square image of a realistic silver shaded Persian cat sitting on a plush beige sofa, facing camera like a refined lifestyle shopping host. Place a blank unbranded home fragrance bottle and small blank box on a marble side table in the foreground. Use warm neutral palette, gentle depth of field, premium lifestyle catalog composition, no visible text.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, plush toy look, chibi style, cartoon style, human hands, product labels, exaggerated accessories, distorted face, extra paws, messy room, low-quality rendering.
+
+Aspect ratio: 1:1. Output exactly that composition.

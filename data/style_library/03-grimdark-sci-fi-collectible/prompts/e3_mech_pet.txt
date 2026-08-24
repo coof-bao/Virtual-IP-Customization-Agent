@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Grimdark sci-fi collectible figure photography, 1/18 scale articulated action figure feel, realistic power armor, weathered metal, tactical gear, battle-worn paint, cinematic low-key lighting, smoke haze, industrial diorama base, high-detail hard-surface CG, premium collector toy photography, serious and not cute.
+
+Create a 1:1 square image of a generic grimdark sci-fi collectible companion drone beside a power-armor action figure. The drone is small, spider-like, mechanical, with weathered metal legs, a sensor head, tiny hazard lights, and scratched armor plates. The power-armor figure is partially visible in the background for scale. Use low-key cinematic lighting, smoke haze, industrial floor texture, and premium collectible photography.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked symbols, no specific franchise insignia, no cute robot face, no cartoon style, no gore, no messy props.
+
+Aspect ratio: 1:1. Output exactly that composition.

@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Chibi designer art-doll collectible style, blind-box toy aesthetics, oversized head with balanced cute proportions, glossy vinyl mixed with soft matte paint, delicate blush, expressive eyes, pastel emotional palette, collectible display lighting, premium toy photography, clean and polished, not childish cartoon.
+
+Create a 1:1 square image of a blind-box collectible lineup with six neutral demo chibi art-doll variants. Each figure is a cat-rabbit hybrid with the same base silhouette but different emotional themes: calm, curious, sleepy, joyful, shy, and dreamy. Use coordinated pastel colors, glossy vinyl, matte painted accents, tiny sculpted accessories, and a clean stepped display platform. No packaging text, no logos.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked characters, no random character styles, no inconsistent scale, no distorted faces, no cluttered background.
+
+Aspect ratio: 1:1. Output exactly that composition.

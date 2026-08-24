@@ -1,0 +1,79 @@
+{
+  "id": "02",
+  "slug": "chibi-designer-art-doll",
+  "name_cn": "潮玩盲盒 Chibi 艺术娃",
+  "priority": "P0",
+  "tags": [
+    "潮玩盲盒",
+    "Q版",
+    "收藏摆件"
+  ],
+  "image_count": 5,
+  "images": [
+    {
+      "code": "B1",
+      "slot_cn": "封面卡",
+      "slot": "cover_card",
+      "aspect": "3:4",
+      "size": "1023x1364",
+      "filename": "b1_cover_card.png",
+      "rel_path": "images/b1_cover_card.png",
+      "prompt_file": "prompts/b1_cover_card.txt",
+      "status": "ready",
+      "bytes": 1423681
+    },
+    {
+      "code": "B2",
+      "slot_cn": "角色应用",
+      "slot": "character",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "b2_character.png",
+      "rel_path": "images/b2_character.png",
+      "prompt_file": "prompts/b2_character.txt",
+      "status": "ready",
+      "bytes": 1180247
+    },
+    {
+      "code": "B3",
+      "slot_cn": "宠物应用",
+      "slot": "pet",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "b3_pet.png",
+      "rel_path": "images/b3_pet.png",
+      "prompt_file": "prompts/b3_pet.txt",
+      "status": "ready",
+      "bytes": 1261607
+    },
+    {
+      "code": "B4",
+      "slot_cn": "微缩场景",
+      "slot": "mini_diorama",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "b4_mini_diorama.png",
+      "rel_path": "images/b4_mini_diorama.png",
+      "prompt_file": "prompts/b4_mini_diorama.txt",
+      "status": "ready",
+      "bytes": 1304058
+    },
+    {
+      "code": "B5",
+      "slot_cn": "盲盒阵列",
+      "slot": "blindbox_lineup",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "b5_blindbox_lineup.png",
+      "rel_path": "images/b5_blindbox_lineup.png",
+      "prompt_file": "prompts/b5_blindbox_lineup.txt",
+      "status": "ready",
+      "bytes": 1286048
+    }
+  ],
+  "cover": "images/b1_cover_card.png",
+  "preview": "images/b1_cover_card.png",
+  "status": "ready",
+  "ready_count": 5,
+  "description": "盲盒潮玩 Q 版娃娃，IP 衍生与收藏向"
+}

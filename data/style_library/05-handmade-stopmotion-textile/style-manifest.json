@@ -1,0 +1,67 @@
+{
+  "id": "05",
+  "slug": "handmade-stopmotion-textile",
+  "name_cn": "手作织物定格玩偶",
+  "priority": "P1",
+  "tags": [
+    "手作织物",
+    "Q版",
+    "治愈手作"
+  ],
+  "image_count": 4,
+  "images": [
+    {
+      "code": "D1",
+      "slot_cn": "封面卡",
+      "slot": "cover_card",
+      "aspect": "3:4",
+      "size": "1023x1364",
+      "filename": "d1_cover_card.png",
+      "rel_path": "images/d1_cover_card.png",
+      "prompt_file": "prompts/d1_cover_card.txt",
+      "status": "ready",
+      "bytes": 2017453
+    },
+    {
+      "code": "D2",
+      "slot_cn": "角色应用",
+      "slot": "character",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "d2_character.png",
+      "rel_path": "images/d2_character.png",
+      "prompt_file": "prompts/d2_character.txt",
+      "status": "ready",
+      "bytes": 1780445
+    },
+    {
+      "code": "D3",
+      "slot_cn": "宠物应用",
+      "slot": "pet",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "d3_pet.png",
+      "rel_path": "images/d3_pet.png",
+      "prompt_file": "prompts/d3_pet.txt",
+      "status": "ready",
+      "bytes": 1730516
+    },
+    {
+      "code": "D4",
+      "slot_cn": "温馨室内",
+      "slot": "cozy_interior",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "d4_cozy_interior.png",
+      "rel_path": "images/d4_cozy_interior.png",
+      "prompt_file": "prompts/d4_cozy_interior.txt",
+      "status": "ready",
+      "bytes": 1774221
+    }
+  ],
+  "cover": "images/d1_cover_card.png",
+  "preview": "images/d1_cover_card.png",
+  "status": "ready",
+  "ready_count": 4,
+  "description": "毛毡织物定格质感，手作温度、亲子治愈向"
+}

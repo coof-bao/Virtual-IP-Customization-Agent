@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic sunny canine action host, outdoor lifestyle product demo, realistic athletic dog movement, golden sunlight, clean unbranded gear, energetic social-commerce catalog style.
+
+Create a square action image of a realistic Labrador retriever trotting beside a blank unbranded outdoor backpack and water bottle on a sunlit trail. Capture the dog mid-step with natural anatomy, bright happy expression, warm rim light, soft background blur, and clear product placement in the foreground. Keep it polished, commercial, and logo-free.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, plush toy look, chibi style, cartoon style, human hands, branded gear, readable patches, motion distortion, unnatural legs, aggressive expression, dirty clutter, low-resolution artifacts.
+
+Aspect ratio: 1:1. Output exactly that composition.

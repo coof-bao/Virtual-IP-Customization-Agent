@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic sunny canine outdoor gear host pose board, realistic dog character consistency, warm daylight, clean campsite and trail DNA, unbranded gear props, no-label commercial reference layout.
+
+Create a square 2x2 pose board showing four small variants of the same realistic golden retriever outdoor host: seated beside backpack facing camera, looking at water bottle, playful standing pose near folded mat, relaxed lying pose by camp gear. Keep consistent fur color, lighting, outdoor palette, and clean product-demo composition. No text labels.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, plush toy look, chibi style, cartoon style, human hands, labels, speech bubbles, branded gear, inconsistent dog identity, distorted anatomy, extra legs, busy background, low-quality artifacts.
+
+Aspect ratio: 1:1. Output exactly that composition.

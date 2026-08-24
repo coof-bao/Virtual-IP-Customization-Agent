@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Premium commercial plush IP photography, soft tactile fur, believable seams and embroidery, high-end e-commerce product lighting, gentle rounded shapes, realistic plush material, clean studio background, warm softbox reflections, no over-cute deformation, preserve toy-like proportions and product credibility.
+
+Create a 1:1 square image of a neutral demo plush pet character, a small round plush puppy with floppy ears, embroidered nose, soft curly beige fur, and a tiny fabric collar. The plush pet sits beside a simple cream gift box on a clean studio surface. The image should feel like a premium social-commerce product preview, with softbox lighting, tactile fabric detail, subtle shadows, and realistic plush construction.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked characters, no real animal photography, no plastic toy look, no excessive cuteness distortion, no messy props.
+
+Aspect ratio: 1:1. Output exactly that composition.

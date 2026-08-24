@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic global digital product presenter, non-celebrity, seated warm gray studio, soft commercial lighting, minimal logo-free wardrobe, blank product box explainer, clean social-commerce library style.
+
+Create a square image of one gender-neutral non-celebrity presenter seated at a small gray table in a seamless studio, explaining a blank unbranded product box with both hands positioned naturally near it. The presenter wears simple logo-free neutral clothing, maintains friendly eye contact, and the box is centered with crisp product-shot lighting. No text or graphics.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, brand marks, readable packaging, overdesigned clothes, distorted hands, extra fingers, unnatural face, duplicate presenter, clutter, props with labels, low-quality artifacts.
+
+Aspect ratio: 1:1. Output exactly that composition.

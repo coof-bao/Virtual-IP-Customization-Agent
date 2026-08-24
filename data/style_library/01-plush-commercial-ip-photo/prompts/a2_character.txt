@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Premium commercial plush IP photography, soft tactile fur, believable seams and embroidery, high-end e-commerce product lighting, gentle rounded shapes, realistic plush material, clean studio background, warm softbox reflections, no over-cute deformation, preserve toy-like proportions and product credibility.
+
+Create a 1:1 square image of a neutral demo plush IP character, a cream-colored plush rabbit-bear hybrid with long soft ears, a stitched smile, tiny fabric paws, and a removable pastel scarf. The character is posed as if greeting livestream viewers, one paw slightly raised, standing on a matte white tabletop with a warm beige backdrop. Use realistic plush fibers, visible stitching, soft shadows, and commercial product photography lighting.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked characters, no exaggerated cartoon face, no hard plastic material, no distorted toy shape, no floating objects.
+
+Aspect ratio: 1:1. Output exactly that composition.

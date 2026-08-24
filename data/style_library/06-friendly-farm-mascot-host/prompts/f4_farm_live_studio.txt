@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Friendly farm mascot digital host style, approachable animal-based character, clean rounded 3D design, warm agricultural colors, soft fur or feathers, trustworthy livestream presenter energy, bright natural light, simple farm-to-commerce environment, wholesome and professional, not military, not blind-box edgy.
+
+Create a 1:1 square image of a clean farm-themed livestream studio hosted by neutral demo animal mascots. Show a friendly rooster host and a calf assistant standing near a wooden counter with unbranded feed bags, grain samples, simple plants, and a bright window looking out to a green field. The composition should be suitable for social-commerce agricultural selling assets, with warm natural light and professional 3D mascot rendering.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no readable packaging, no trademarked characters, no grimdark lighting, no messy barn dirt, no human model, no UI elements.
+
+Aspect ratio: 1:1. Output exactly that composition.

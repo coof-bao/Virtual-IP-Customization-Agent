@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Premium commercial plush IP photography, soft tactile fur, believable seams and embroidery, high-end e-commerce product lighting, gentle rounded shapes, realistic plush material, clean studio background, warm softbox reflections, no over-cute deformation, preserve toy-like proportions and product credibility.
+
+Create a 3:4 vertical cover card image for a neutral demo plush character named "Demo Bear", a soft beige plush bear with a tiny blue scarf and simple embroidered eyes. The character should stand on a seamless warm ivory studio set, with subtle shadow on the floor, premium product photography quality, shallow depth of field, soft rim light, and clean composition suitable for a social-commerce style library cover. No title text, no labels.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked characters, no distorted anatomy, no plastic skin, no excessive chibi deformation, no extra limbs, no messy background.
+
+Aspect ratio: 3:4. Output exactly that composition.

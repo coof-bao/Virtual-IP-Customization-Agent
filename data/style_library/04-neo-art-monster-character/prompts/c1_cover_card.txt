@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Neo art-toy monster character style, expressive creature design, gallery collectible energy, bold silhouette, tactile fur or sculptural surface, vivid accent color, slightly weird but charming expression, clean art direction, hybrid 2D concept art and premium 3D toy rendering, strong personality without horror gore.
+
+Create a 3:4 vertical cover card image of a neutral demo art-toy monster named "Roko Fuzz", a compact red-orange furry cat-like creature with asymmetric ears, big curious eyes, tiny fangs, and oversized mitten paws. The character stands on a simple gray pedestal against a muted gallery background, with dramatic soft lighting and a premium character-design showcase feeling. No text.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked characters, no blood, no horror gore, no cheap mascot look, no excessive cuteness, no messy background.
+
+Aspect ratio: 3:4. Output exactly that composition.

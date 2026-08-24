@@ -1,0 +1,63 @@
+{
+  "id": "08",
+  "name_cn": "轻奢猫咪生活方式主播",
+  "slug": "luxe-feline-lifestyle-host",
+  "priority": "P0",
+  "group": "写实宠物数字主播",
+  "images": [
+    {
+      "code": "H1",
+      "slot_cn": "封面卡",
+      "slot": "cover_card",
+      "aspect": "3:4",
+      "size": "1024x1536",
+      "filename": "h1_cover_card.png",
+      "rel_path": "images/h1_cover_card.png",
+      "prompt_file": "prompts/h1_cover_card.txt",
+      "status": "ready",
+      "bytes": 2096324
+    },
+    {
+      "code": "H2",
+      "slot_cn": "客厅主播",
+      "slot": "living_room_host",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "h2_living_room_host.png",
+      "rel_path": "images/h2_living_room_host.png",
+      "prompt_file": "prompts/h2_living_room_host.txt",
+      "status": "ready",
+      "bytes": 1493220
+    },
+    {
+      "code": "H3",
+      "slot_cn": "梳妆台讲解",
+      "slot": "vanity_explainer",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "h3_vanity_explainer.png",
+      "rel_path": "images/h3_vanity_explainer.png",
+      "prompt_file": "prompts/h3_vanity_explainer.txt",
+      "status": "ready",
+      "bytes": 1497204
+    },
+    {
+      "code": "H4",
+      "slot_cn": "姿态板",
+      "slot": "pose_board",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "h4_pose_board.png",
+      "rel_path": "images/h4_pose_board.png",
+      "prompt_file": "prompts/h4_pose_board.txt",
+      "status": "ready",
+      "bytes": 1624684
+    }
+  ],
+  "tags": [
+    "轻奢猫咪",
+    "写实",
+    "带货主播"
+  ],
+  "description": "轻奢生活场景写实猫咪，美妆 / 家居主播向"
+}

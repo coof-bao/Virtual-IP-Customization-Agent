@@ -1,0 +1,67 @@
+{
+  "id": "04",
+  "slug": "neo-art-monster-character",
+  "name_cn": "艺潮怪物角色板",
+  "priority": "P1",
+  "tags": [
+    "怪物角色",
+    "艺潮插画",
+    "收藏摆件"
+  ],
+  "image_count": 4,
+  "images": [
+    {
+      "code": "C1",
+      "slot_cn": "封面卡",
+      "slot": "cover_card",
+      "aspect": "3:4",
+      "size": "1023x1364",
+      "filename": "c1_cover_card.png",
+      "rel_path": "images/c1_cover_card.png",
+      "prompt_file": "prompts/c1_cover_card.txt",
+      "status": "ready",
+      "bytes": 2161123
+    },
+    {
+      "code": "C2",
+      "slot_cn": "角色应用",
+      "slot": "character",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "c2_character.png",
+      "rel_path": "images/c2_character.png",
+      "prompt_file": "prompts/c2_character.txt",
+      "status": "ready",
+      "bytes": 1516708
+    },
+    {
+      "code": "C3",
+      "slot_cn": "表情动作板",
+      "slot": "expression_board",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "c3_expression_board.png",
+      "rel_path": "images/c3_expression_board.png",
+      "prompt_file": "prompts/c3_expression_board.txt",
+      "status": "ready",
+      "bytes": 1123507
+    },
+    {
+      "code": "C4",
+      "slot_cn": "潮流室内",
+      "slot": "trendy_interior",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "c4_trendy_interior.png",
+      "rel_path": "images/c4_trendy_interior.png",
+      "prompt_file": "prompts/c4_trendy_interior.txt",
+      "status": "ready",
+      "bytes": 1540292
+    }
+  ],
+  "cover": "images/c1_cover_card.png",
+  "preview": "images/c1_cover_card.png",
+  "status": "ready",
+  "ready_count": 4,
+  "description": "艺术潮流怪物设定，张力强的个性化 IP"
+}

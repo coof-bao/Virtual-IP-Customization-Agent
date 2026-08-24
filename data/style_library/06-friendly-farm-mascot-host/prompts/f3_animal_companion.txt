@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Friendly farm mascot digital host style, approachable animal-based character, clean rounded 3D design, warm agricultural colors, soft fur or feathers, trustworthy livestream presenter energy, bright natural light, simple farm-to-commerce environment, wholesome and professional, not military, not blind-box edgy.
+
+Create a 1:1 square image of a neutral demo farm mascot pet companion, a small fluffy chick with soft yellow feathers, tiny orange feet, bright curious eyes, and a little green bandana. The chick stands beside a clean bowl of grain on a sunlit wooden farm table. Use rounded 3D character design, warm agricultural palette, natural light, and friendly e-commerce mascot styling.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked characters, no realistic poultry farm grime, no military elements, no scary beak, no blind-box vinyl look, no clutter.
+
+Aspect ratio: 1:1. Output exactly that composition.

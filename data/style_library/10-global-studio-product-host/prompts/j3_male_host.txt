@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic non-celebrity male digital product presenter, same warm gray studio DNA, softbox product lighting, minimal logo-free clothes, neutral unbranded demo setup, commercial social-commerce reference.
+
+Create a square image of a non-celebrity male presenter seated on a simple stool in a seamless gray studio, wearing a plain charcoal overshirt and neutral pants with no logos. He gestures with one hand toward a blank unbranded product bottle and box on a small pedestal while looking at camera with a calm professional expression. Keep realistic proportions, clean shadows, premium product focus.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, brand marks on clothing, readable packaging, exaggerated styling, distorted hands, extra fingers, uncanny face, duplicated body, cluttered studio, low-resolution artifacts.
+
+Aspect ratio: 1:1. Output exactly that composition.

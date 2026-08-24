@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic studio pet host expression board, realistic cat and dog fur, neutral gray seamless studio, soft commercial lighting, clean pose-reference layout for social-commerce style library, no text labels.
+
+Create a square 2x2 expression board with four small pose variants of the same realistic cat-and-dog host duo: friendly front-facing, curious product-looking, excited attentive, calm confident. Each quadrant uses the same gray studio DNA and clean wood pedestal, with consistent lighting and scale. Keep the layout label-free, like a commercial character reference sheet without words.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, plush toy look, chibi style, cartoon style, human hands, text labels, speech bubbles, costumes, inconsistent species, distorted anatomy, extra limbs, busy background.
+
+Aspect ratio: 1:1. Output exactly that composition.

@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Handmade textile stop-motion doll style, cozy crafted character, knitted yarn, felt, visible stitching, slight handmade asymmetry, warm miniature set, soft cinematic stop-motion lighting, tactile materials, charming imperfections, premium craft photography, not glossy vinyl, not mass-produced plastic.
+
+Create a 1:1 square image of a neutral demo handmade textile pet, a tiny stitched lamb-cat creature made of cream boucle fabric, felt ears, embroidered sleepy eyes, and little yarn paws. It sits in a miniature basket with a folded linen blanket. Use warm cozy lighting, shallow depth of field, visible handmade seams, soft textile texture, and a premium craft product photography feeling.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked characters, no real animal photo, no plastic shine, no dirty fabric, no horror mood, no clutter.
+
+Aspect ratio: 1:1. Output exactly that composition.

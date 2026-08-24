@@ -1,0 +1,48 @@
+{
+  "brand": {
+    "name": "Joyprotyn",
+    "market": "US social-commerce",
+    "category": "Poultry nutrition"
+  },
+  "products": [
+    {
+      "pid": "1730439451240272871",
+      "name_en": "Black Soldier Fly",
+      "name_zh": "黑水虻",
+      "sku": "10lb",
+      "folder": "products/black-soldier-fly",
+      "selling_points": [
+        {"point": "52% 高蛋白与天然高钙"},
+        {"point": "微量元素丰富，促进羽毛丰满与免疫"},
+        {"point": "100% 纯天然、非基因改造、超强适口性"}
+      ],
+      "audience": "后院养鸡主、农场主及家禽养殖爱好者"
+    },
+    {
+      "pid": "1732014367944250343",
+      "name_en": "Mealworms",
+      "name_zh": "黄粉虫",
+      "sku": "10lb",
+      "folder": "products/mealworms",
+      "selling_points": [
+        {"point": "20%–25% 高粗脂与密集能量"},
+        {"point": "52% 纯植物基高蛋白，适合换羽期"},
+        {"point": "100% 纯天然零添加，适口性高"}
+      ],
+      "audience": "后院养鸡主、农场主及家禽养殖爱好者"
+    },
+    {
+      "pid": "1732418086833525735",
+      "name_en": "Chicken Herbal Guard",
+      "name_zh": "鸡用草本营养粉",
+      "sku": "1lb",
+      "folder": "products/herbal-guard",
+      "selling_points": [
+        {"point": "草本复合配方，添加南瓜籽"},
+        {"point": "支持蛋壳、羽毛与日常营养管理"},
+        {"point": "鸡舍旁易取用的大阔口罐装设计"}
+      ],
+      "audience": "后院养鸡主、农场主及家禽养殖爱好者"
+    }
+  ]
+}

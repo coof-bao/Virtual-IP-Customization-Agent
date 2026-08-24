@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Chibi designer art-doll collectible style, blind-box toy aesthetics, oversized head with balanced cute proportions, glossy vinyl mixed with soft matte paint, delicate blush, expressive eyes, pastel emotional palette, collectible display lighting, premium toy photography, clean and polished, not childish cartoon.
+
+Create a 1:1 square image of a neutral demo chibi designer toy character, a tiny fox-bunny art doll wearing a removable translucent raincoat and small boots. The character has a soft peach and mint color palette, large glassy eyes, a subtle shy expression, and high-quality vinyl texture. Place it on a small acrylic display stand with clean pastel lighting and soft shadow, like a blind-box collectible preview.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked characters, no plush fur, no hyperreal human skin, no messy background, no distorted face.
+
+Aspect ratio: 1:1. Output exactly that composition.

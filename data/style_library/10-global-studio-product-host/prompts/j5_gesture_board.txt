@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic non-celebrity global digital presenter gesture board, consistent warm gray studio DNA, softbox lighting, minimal logo-free clothing, neutral unbranded product-host reference sheet, no text labels.
+
+Create a square 2x2 gesture board with four small variants of the same non-celebrity presenter in the gray studio: open palm presenting, pointing gently toward a blank product box, holding both hands near chest in explanation, relaxed confident seated pose. Maintain consistent identity, wardrobe, lighting, camera distance, and clean product-host composition. No labels or UI.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, brand marks on clothing, readable packaging, text labels, speech bubbles, distorted hands, extra fingers, inconsistent face, duplicated limbs, cluttered background, low-resolution artifacts.
+
+Aspect ratio: 1:1. Output exactly that composition.

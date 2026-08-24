@@ -1,0 +1,45 @@
+{
+  "platform": "US social-commerce",
+  "ratio": "9:16",
+  "scene": "live_streaming",
+  "archetype": "plush-toy-ip",
+  "host_name": "棕绒巫师泰迪熊",
+  "host_name_en": "Brown Velvet Wizard Teddy Bear",
+  "product_intro": "MINISO Gifford Bear plush with black wizard cloak, green-silver Slytherin trim and crest, designed for US livestream commerce",
+  "character_brief_zh": "一名面向美国跨平台直播电商的带货主播，形象上 1:1 还原原型；它是一只拥有蓬松棕色卷毛的经典泰迪熊玩偶，口鼻部呈现米白色，深棕色圆鼻。身穿学院风黑色巫师斗篷，内衬墨绿配银条纹，胸前有蛇院徽章。以可爱巫师形象与生动肢体表现展示商品，吸引海外观众互动下单。",
+  "visual_anchors": [
+    "brown curly sherpa plush fur",
+    "cream beige muzzle and paw pads",
+    "dark brown oval velvet nose",
+    "black wizard cloak with green-silver striped lining",
+    "Slytherin-style chest crest emblem",
+    "small glossy black bead eyes"
+  ],
+  "forbidden_directions": [
+    "do not change fur color or curl pattern",
+    "do not remove wizard cloak or crest",
+    "do not humanize into realistic bear",
+    "do not add unrelated costumes"
+  ],
+  "expressions_required": [
+    "Friendly",
+    "Surprised",
+    "Explaining",
+    "Urgent-CTA",
+    "Warm-chat"
+  ],
+  "gestures_required": [
+    "point-to-product",
+    "open-palm-present",
+    "OK-sign",
+    "wave-hi",
+    "heart-hands"
+  ],
+  "reference_images": [],
+  "i2i_required": true,
+  "accessory_extension": [
+    "magic wand as optional live-demo prop only, not present on physical toy"
+  ],
+  "ip_board_prompt_hero": "Full-body 3D collectible vinyl figure render of the exact plush teddy bear from reference images. 1:1 preserve identity: brown curly sherpa fur, cream muzzle, dark brown nose, black wizard cloak with green-silver striped trim and Slytherin crest on chest. Standing neutral hero pose, soft studio lighting, clean light gray background, high detail product photography style, no text, no watermark.",
+  "ip_board_prompt_sheet": "Professional horizontal character IP design board on grid blueprint paper. LEFT third: same 3D collectible figure standing hero from reference. RIGHT two-thirds: orthographic turnaround front side back views, head front and profile callouts, cloak flat lay with green-silver lining, chest crest badge close-up, optional magic wand accessory for live commerce. 1:1 match reference plush toy exactly. Technical concept art layout with leader lines, white grid background, no watermark."
+}

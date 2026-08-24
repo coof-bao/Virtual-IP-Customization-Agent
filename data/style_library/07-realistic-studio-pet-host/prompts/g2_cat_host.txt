@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic cat social-commerce demo host in a neutral gray studio, soft commercial lighting, realistic fur, clean product table, premium livestream-commerce reference, neutral unbranded demo.
+
+Create a square image of a realistic British shorthair cat sitting behind a small matte table, facing camera as if presenting an unbranded skincare-style bottle and blank carton. The cat posture is attentive and expressive, ears forward, paws naturally resting on the table edge without human traits, gray seamless background, subtle rim light, crisp product clarity.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, plush toy look, chibi style, cartoon style, human hands, anthropomorphic clothing, product labels, distorted paws, extra objects, clutter, low-quality rendering.
+
+Aspect ratio: 1:1. Output exactly that composition.

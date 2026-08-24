@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Handmade textile stop-motion doll style, cozy crafted character, knitted yarn, felt, visible stitching, slight handmade asymmetry, warm miniature set, soft cinematic stop-motion lighting, tactile materials, charming imperfections, premium craft photography, not glossy vinyl, not mass-produced plastic.
+
+Create a 1:1 square image of a warm miniature handmade room featuring several neutral demo textile dolls. Include a knitted pixie doll, a stitched lamb-cat pet, a tiny patchwork cushion, wooden shelves, linen curtains, and soft afternoon window light. The scene should feel like a handcrafted stop-motion set for a cozy livestream product story, with tactile fabric details and charming imperfections.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked characters, no human hands, no glossy plastic toys, no creepy atmosphere, no cluttered room, no readable text.
+
+Aspect ratio: 1:1. Output exactly that composition.

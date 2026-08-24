@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic luxury feline lifestyle social-commerce host, elegant cream-and-warm-gray interior studio, realistic longhair cat, marble and brushed-gold accents, soft editorial lighting, premium unbranded product demo, neutral commercial reference.
+
+Create a vertical cover card featuring a realistic white ragdoll cat seated on a curved cream lounge chair beside a small marble side table with blank unbranded beauty and lifestyle products. The cat looks poised and host-like, with glossy realistic fur, warm window-like light, luxury apartment atmosphere, tasteful minimal styling, no text overlays.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, plush toy look, chibi style, cartoon style, human hands, branded packaging, jewelry logos, fantasy features, distorted paws, clutter, harsh shadows, low-resolution artifacts.
+
+Aspect ratio: 3:4. Output exactly that composition.

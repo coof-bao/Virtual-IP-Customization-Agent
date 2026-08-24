@@ -1,0 +1,67 @@
+{
+  "id": "06",
+  "slug": "friendly-farm-mascot-host",
+  "name_cn": "农场亲和吉祥物主播",
+  "priority": "P1",
+  "tags": [
+    "3D吉祥物",
+    "Q版",
+    "带货主播"
+  ],
+  "image_count": 4,
+  "images": [
+    {
+      "code": "F1",
+      "slot_cn": "封面卡",
+      "slot": "cover_card",
+      "aspect": "3:4",
+      "size": "1023x1364",
+      "filename": "f1_cover_card.png",
+      "rel_path": "images/f1_cover_card.png",
+      "prompt_file": "prompts/f1_cover_card.txt",
+      "status": "ready",
+      "bytes": 2226665
+    },
+    {
+      "code": "F2",
+      "slot_cn": "主播角色",
+      "slot": "host_character",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "f2_host_character.png",
+      "rel_path": "images/f2_host_character.png",
+      "prompt_file": "prompts/f2_host_character.txt",
+      "status": "ready",
+      "bytes": 1586763
+    },
+    {
+      "code": "F3",
+      "slot_cn": "动物伙伴",
+      "slot": "animal_companion",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "f3_animal_companion.png",
+      "rel_path": "images/f3_animal_companion.png",
+      "prompt_file": "prompts/f3_animal_companion.txt",
+      "status": "ready",
+      "bytes": 1621501
+    },
+    {
+      "code": "F4",
+      "slot_cn": "农场直播间",
+      "slot": "farm_live_studio",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "f4_farm_live_studio.png",
+      "rel_path": "images/f4_farm_live_studio.png",
+      "prompt_file": "prompts/f4_farm_live_studio.txt",
+      "status": "ready",
+      "bytes": 1604206
+    }
+  ],
+  "cover": "images/f1_cover_card.png",
+  "preview": "images/f1_cover_card.png",
+  "status": "ready",
+  "ready_count": 4,
+  "description": "3D 农场动物吉祥物，农牧 / 宠粮亲和主播"
+}

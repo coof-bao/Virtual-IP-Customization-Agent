@@ -1,0 +1,39 @@
+{
+  "platform": "US social-commerce",
+  "ratio": "9:16",
+  "scene": "live_streaming",
+  "archetype": "tts-live-host",
+  "host_name": "Clucky Joy",
+  "character_description": "Whimsical Q-version 3D designer-toy hen mascot for US social-commerce livestream. Fluffy cream-white round body with soft layered feather texture, small orange comb and orange beak, stubby orange feet, large glossy friendly black bead eyes, and a tiny warm smile. Wears a chunky hand-knit grass-green neck scarf without logos. Chibi proportions with a large head and compact body. High-quality stylized 3D render with vinyl and plush designer-toy materials. Not human, not a realistic animal photo, and not flat 2D anime.",
+  "product_intro": "Natural poultry nutrition line for US backyard chicken keepers, covering black soldier fly larvae, mealworms, and an herbal flock supplement.",
+  "visual_anchors": [
+    "fluffy cream hen with orange comb and beak",
+    "grass-green knit neck scarf",
+    "round glossy friendly black bead eyes"
+  ],
+  "forbidden_directions": [
+    "no human livestream host or realistic human proportions",
+    "no discount text or BUY NOW on body or scarf",
+    "no medical cure or disease treatment claims",
+    "no anime flat 2D illustration style",
+    "no scary or aggressive chicken expression",
+    "no readable brand logo text on scarf"
+  ],
+  "expressions_required": [
+    "Friendly",
+    "Surprised",
+    "Explaining",
+    "Urgent-CTA",
+    "Warm-chat"
+  ],
+  "gestures_required": [
+    "point-to-product",
+    "open-palm-present",
+    "OK-sign",
+    "wave-hi",
+    "heart-hands"
+  ],
+  "reference_images": [],
+  "i2i_required": false,
+  "archetype_notes": "Keep a 9:16 livestream character reference sheet layout with a hero pose, turnaround, expressions, gestures, and detail callouts."
+}

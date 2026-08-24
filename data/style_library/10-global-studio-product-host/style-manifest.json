@@ -1,0 +1,75 @@
+{
+  "id": "10",
+  "name_cn": "全球灰棚真人数字主播",
+  "slug": "global-studio-product-host",
+  "priority": "P0",
+  "group": "写实真人数字主播",
+  "images": [
+    {
+      "code": "J1",
+      "slot_cn": "封面卡",
+      "slot": "cover_card",
+      "aspect": "3:4",
+      "size": "1024x1536",
+      "filename": "j1_cover_card.png",
+      "rel_path": "images/j1_cover_card.png",
+      "prompt_file": "prompts/j1_cover_card.txt",
+      "status": "ready",
+      "bytes": 2123707
+    },
+    {
+      "code": "J2",
+      "slot_cn": "女性主播",
+      "slot": "female_host",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "j2_female_host.png",
+      "rel_path": "images/j2_female_host.png",
+      "prompt_file": "prompts/j2_female_host.txt",
+      "status": "ready",
+      "bytes": 1295099
+    },
+    {
+      "code": "J3",
+      "slot_cn": "男性主播",
+      "slot": "male_host",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "j3_male_host.png",
+      "rel_path": "images/j3_male_host.png",
+      "prompt_file": "prompts/j3_male_host.txt",
+      "status": "ready",
+      "bytes": 1315409
+    },
+    {
+      "code": "J4",
+      "slot_cn": "坐姿讲解",
+      "slot": "seated_explainer",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "j4_seated_explainer.png",
+      "rel_path": "images/j4_seated_explainer.png",
+      "prompt_file": "prompts/j4_seated_explainer.txt",
+      "status": "ready",
+      "bytes": 1261810
+    },
+    {
+      "code": "J5",
+      "slot_cn": "手势板",
+      "slot": "gesture_board",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "j5_gesture_board.png",
+      "rel_path": "images/j5_gesture_board.png",
+      "prompt_file": "prompts/j5_gesture_board.txt",
+      "status": "ready",
+      "bytes": 1425080
+    }
+  ],
+  "tags": [
+    "真人主播",
+    "写实",
+    "带货主播"
+  ],
+  "description": "全球化灰棚真人数字主播，通用电商带货"
+}

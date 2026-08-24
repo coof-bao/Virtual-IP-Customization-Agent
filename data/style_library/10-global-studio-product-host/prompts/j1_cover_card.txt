@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic non-celebrity global digital product presenters, neutral warm gray studio, softbox lighting, minimal logo-free clothing, clean unbranded product pedestal, social-commerce commercial style library reference, balanced gender-neutral cover.
+
+Create a vertical cover card with two balanced non-celebrity presenters, one feminine and one masculine, seated or standing symmetrically in a warm gray seamless studio around a simple white pedestal holding blank unbranded product boxes and bottles. Use natural hand poses, friendly professional expressions, diverse global appearance, clean catalog lighting, no text overlays.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, brand marks on clothing, readable packaging, exaggerated fashion logos, distorted hands, extra fingers, uncanny face, cluttered background, harsh shadows, low-resolution artifacts.
+
+Aspect ratio: 3:4. Output exactly that composition.

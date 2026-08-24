@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Handmade textile stop-motion doll style, cozy crafted character, knitted yarn, felt, visible stitching, slight handmade asymmetry, warm miniature set, soft cinematic stop-motion lighting, tactile materials, charming imperfections, premium craft photography, not glossy vinyl, not mass-produced plastic.
+
+Create a 1:1 square image of a neutral demo textile doll character, a small hand-sewn forest pixie with a knitted green hood, beige felt face, embroidered smile, patchwork tunic, and soft yarn hair. The character stands on a tiny handmade set with paper leaves and a wooden spool. Use warm stop-motion lighting, visible fabric texture, stitched seams, and a cozy handcrafted feel.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked characters, no glossy plastic, no realistic human skin, no creepy doll expression, no extra fingers, no messy background.
+
+Aspect ratio: 1:1. Output exactly that composition.

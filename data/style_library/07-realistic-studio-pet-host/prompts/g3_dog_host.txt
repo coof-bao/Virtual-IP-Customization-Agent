@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic dog social-commerce demo host in a warm neutral gray studio, softbox reflections, realistic fur texture, clean product demo staging, commercial short-video shopping style, logo-free neutral demo.
+
+Create a square image of a realistic beagle dog sitting behind a simple studio table, looking toward camera with a friendly host expression. Place one blank unbranded product pouch and one small unbranded bottle on the table, arranged neatly for a product recommendation shot. Use shallow depth of field, natural shadows, balanced composition, high-end e-commerce lighting.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, plush toy look, chibi style, cartoon style, human hands, costumes, labeled packaging, distorted snout, extra legs, cluttered background, low-resolution artifacts.
+
+Aspect ratio: 1:1. Output exactly that composition.

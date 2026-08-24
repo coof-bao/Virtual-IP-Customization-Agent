@@ -1,0 +1,63 @@
+{
+  "id": "12",
+  "name_cn": "精密科技家居专家",
+  "slug": "precision-tech-home-expert",
+  "priority": "P0",
+  "group": "仿真人数字讲解官",
+  "images": [
+    {
+      "code": "L1",
+      "slot_cn": "封面卡",
+      "slot": "cover_card",
+      "aspect": "3:4",
+      "size": "1024x1536",
+      "filename": "l1_cover_card.png",
+      "rel_path": "images/l1_cover_card.png",
+      "prompt_file": "prompts/l1_cover_card.txt",
+      "status": "ready",
+      "bytes": 1983397
+    },
+    {
+      "code": "L2",
+      "slot_cn": "家电讲解",
+      "slot": "appliance_explainer",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "l2_appliance_explainer.png",
+      "rel_path": "images/l2_appliance_explainer.png",
+      "prompt_file": "prompts/l2_appliance_explainer.txt",
+      "status": "ready",
+      "bytes": 1400193
+    },
+    {
+      "code": "L3",
+      "slot_cn": "功能讲解",
+      "slot": "feature_explainer",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "l3_feature_explainer.png",
+      "rel_path": "images/l3_feature_explainer.png",
+      "prompt_file": "prompts/l3_feature_explainer.txt",
+      "status": "ready",
+      "bytes": 1327280
+    },
+    {
+      "code": "L4",
+      "slot_cn": "坐姿专家",
+      "slot": "seated_expert",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "l4_seated_expert.png",
+      "rel_path": "images/l4_seated_expert.png",
+      "prompt_file": "prompts/l4_seated_expert.txt",
+      "status": "ready",
+      "bytes": 1278994
+    }
+  ],
+  "tags": [
+    "真人主播",
+    "科技家居",
+    "带货主播"
+  ],
+  "description": "精密科技感真人专家，3C / 家居硬核讲解"
+}

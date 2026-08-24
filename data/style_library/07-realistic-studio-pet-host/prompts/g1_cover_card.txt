@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic cat and dog social-commerce demo hosts in a neutral warm gray studio, softbox lighting, natural fur detail, premium commercial product-shot composition, clean wood pedestal, neutral demo only, no brand identity.
+
+Create a vertical cover card showing a realistic orange tabby cat and a realistic golden retriever sitting side by side on a simple round wood pedestal in a gray studio. The pets face camera like friendly digital shopping hosts, with one blank unbranded product box between them, soft shadows, polished catalog lighting, modern e-commerce thumbnail clarity, no text overlays.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, plush toy look, chibi style, cartoon style, human hands, collars with logos, distorted anatomy, extra limbs, messy background, low-resolution artifacts.
+
+Aspect ratio: 3:4. Output exactly that composition.

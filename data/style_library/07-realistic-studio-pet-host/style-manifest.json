@@ -1,0 +1,75 @@
+{
+  "id": "07",
+  "name_cn": "灰棚写实猫狗数字主播",
+  "slug": "realistic-studio-pet-host",
+  "priority": "P0",
+  "group": "写实宠物数字主播",
+  "images": [
+    {
+      "code": "G1",
+      "slot_cn": "封面卡",
+      "slot": "cover_card",
+      "aspect": "3:4",
+      "size": "1024x1536",
+      "filename": "g1_cover_card.png",
+      "rel_path": "images/g1_cover_card.png",
+      "prompt_file": "prompts/g1_cover_card.txt",
+      "status": "ready",
+      "bytes": 2494928
+    },
+    {
+      "code": "G2",
+      "slot_cn": "猫主播",
+      "slot": "cat_host",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "g2_cat_host.png",
+      "rel_path": "images/g2_cat_host.png",
+      "prompt_file": "prompts/g2_cat_host.txt",
+      "status": "ready",
+      "bytes": 1385000
+    },
+    {
+      "code": "G3",
+      "slot_cn": "狗主播",
+      "slot": "dog_host",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "g3_dog_host.png",
+      "rel_path": "images/g3_dog_host.png",
+      "prompt_file": "prompts/g3_dog_host.txt",
+      "status": "ready",
+      "bytes": 1445522
+    },
+    {
+      "code": "G4",
+      "slot_cn": "双宠讲解",
+      "slot": "duo_explainer",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "g4_duo_explainer.png",
+      "rel_path": "images/g4_duo_explainer.png",
+      "prompt_file": "prompts/g4_duo_explainer.txt",
+      "status": "ready",
+      "bytes": 1508382
+    },
+    {
+      "code": "G5",
+      "slot_cn": "表情板",
+      "slot": "expression_board",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "g5_expression_board.png",
+      "rel_path": "images/g5_expression_board.png",
+      "prompt_file": "prompts/g5_expression_board.txt",
+      "status": "ready",
+      "bytes": 1743022
+    }
+  ],
+  "tags": [
+    "写实猫狗",
+    "写实",
+    "带货主播"
+  ],
+  "description": "灰棚棚拍写实猫狗，宠物品类数字主播"
+}

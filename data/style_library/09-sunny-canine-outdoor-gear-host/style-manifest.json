@@ -1,0 +1,63 @@
+{
+  "id": "09",
+  "name_cn": "阳光犬系户外装备主播",
+  "slug": "sunny-canine-outdoor-gear-host",
+  "priority": "P0",
+  "group": "写实宠物数字主播",
+  "images": [
+    {
+      "code": "I1",
+      "slot_cn": "封面卡",
+      "slot": "cover_card",
+      "aspect": "3:4",
+      "size": "1024x1536",
+      "filename": "i1_cover_card.png",
+      "rel_path": "images/i1_cover_card.png",
+      "prompt_file": "prompts/i1_cover_card.txt",
+      "status": "ready",
+      "bytes": 2855141
+    },
+    {
+      "code": "I2",
+      "slot_cn": "户外装备主播",
+      "slot": "outdoor_gear_host",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "i2_outdoor_gear_host.png",
+      "rel_path": "images/i2_outdoor_gear_host.png",
+      "prompt_file": "prompts/i2_outdoor_gear_host.txt",
+      "status": "ready",
+      "bytes": 1836166
+    },
+    {
+      "code": "I3",
+      "slot_cn": "阳光动作",
+      "slot": "sunny_action",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "i3_sunny_action.png",
+      "rel_path": "images/i3_sunny_action.png",
+      "prompt_file": "prompts/i3_sunny_action.txt",
+      "status": "ready",
+      "bytes": 1788749
+    },
+    {
+      "code": "I4",
+      "slot_cn": "姿态板",
+      "slot": "pose_board",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "i4_pose_board.png",
+      "rel_path": "images/i4_pose_board.png",
+      "prompt_file": "prompts/i4_pose_board.txt",
+      "status": "ready",
+      "bytes": 2008150
+    }
+  ],
+  "tags": [
+    "户外犬系",
+    "写实",
+    "带货主播"
+  ],
+  "description": "阳光户外写实犬系，运动 / 户外装备主播"
+}

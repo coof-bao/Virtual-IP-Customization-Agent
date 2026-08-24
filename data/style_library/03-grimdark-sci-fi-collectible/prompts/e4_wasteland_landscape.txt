@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Grimdark sci-fi collectible figure photography, 1/18 scale articulated action figure feel, realistic power armor, weathered metal, tactical gear, battle-worn paint, cinematic low-key lighting, smoke haze, industrial diorama base, high-detail hard-surface CG, premium collector toy photography, serious and not cute.
+
+Create a 1:1 square diorama landscape image showing a generic grimdark power-armor collectible figure walking through a ruined industrial wasteland. Include broken concrete, rusted pipes, scattered shell casings, ash-gray dust, orange backlight, and smoke haze. The figure should be a miniature collectible with realistic articulation and weathered armor, not a full-size human. Use cinematic composition and dramatic depth.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked faction symbols, no specific franchise references, no cute proportions, no fantasy magic, no blood or gore, no real battlefield photo.
+
+Aspect ratio: 1:1. Output exactly that composition.

@@ -1,0 +1,39 @@
+{
+  "platform": "US social-commerce",
+  "ratio": "9:16",
+  "scene": "live_streaming",
+  "archetype": "tts-live-host",
+  "host_name": "Buzz Calci",
+  "character_description": "Whimsical Q-version 3D designer-toy black soldier fly larva mascot for US social-commerce livestream. Golden-brown segmented plush body with soft vinyl segments, an oversized chibi head, large friendly glossy black eyes, and a tiny cheerful smile. A small green leaf-shaped eco pin sits on the chest. Short stubby arms support clear livestream gestures. Cute collectible art-doll aesthetic with neutral studio lighting and soft shadows. Not human, not a photorealistic larva, not flat 2D anime, and not gross or scary.",
+  "product_intro": "Natural black soldier fly larvae product for US backyard chicken keepers, positioned around protein, calcium, and whole-food nutrition.",
+  "visual_anchors": [
+    "golden-brown segmented plush larva body",
+    "large friendly glossy eyes on chibi head",
+    "small leaf-shaped eco pin on chest"
+  ],
+  "forbidden_directions": [
+    "no realistic gross insect anatomy or slime",
+    "no human host redesign",
+    "no exaggerated discount or percentage text on body",
+    "no medical cure or treatment claims",
+    "no before-and-after health comparison panels",
+    "no readable brand logo text on chest badge"
+  ],
+  "expressions_required": [
+    "Friendly",
+    "Surprised",
+    "Explaining",
+    "Urgent-CTA",
+    "Warm-chat"
+  ],
+  "gestures_required": [
+    "point-to-product",
+    "open-palm-present",
+    "OK-sign",
+    "wave-hi",
+    "heart-hands"
+  ],
+  "reference_images": [],
+  "i2i_required": false,
+  "archetype_notes": "Keep a 9:16 livestream character reference sheet layout with a hero pose, turnaround, expressions, gestures, and detail callouts."
+}

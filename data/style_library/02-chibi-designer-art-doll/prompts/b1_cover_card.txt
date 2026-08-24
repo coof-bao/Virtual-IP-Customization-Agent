@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Chibi designer art-doll collectible style, blind-box toy aesthetics, oversized head with balanced cute proportions, glossy vinyl mixed with soft matte paint, delicate blush, expressive eyes, pastel emotional palette, collectible display lighting, premium toy photography, clean and polished, not childish cartoon.
+
+Create a 3:4 vertical cover card image featuring a neutral demo chibi art-doll named "Mira Moonbun", a small cat-rabbit hybrid designer toy with rounded ears, a moon-shaped forehead mark, pearl-white vinyl body, lavender blush, and tiny sculpted paws. Place the figure on a minimal pastel pedestal with soft gradient background and subtle studio reflections. The image should look like a premium blind-box style library cover, no text.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked characters, no cheap plastic look, no exaggerated baby proportions, no cluttered background, no extra limbs.
+
+Aspect ratio: 3:4. Output exactly that composition.

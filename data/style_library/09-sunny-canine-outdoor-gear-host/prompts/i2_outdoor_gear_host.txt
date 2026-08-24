@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic canine outdoor gear host, sunny natural light, realistic dog fur, clean campsite product table, neutral unbranded gear demo, social-commerce commercial reference.
+
+Create a square image of a realistic border collie seated beside a low camp table, looking at camera like an energetic product host. On the table place a blank unbranded portable lamp, rolled towel, and simple gear pouch with no markings. Background shows soft green park bokeh and warm sunlight, with product clarity and friendly adventure mood.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, plush toy look, chibi style, cartoon style, human hands, readable labels, branded outdoor equipment, unnatural dog clothing, distorted snout, extra limbs, cluttered campsite, low-quality artifacts.
+
+Aspect ratio: 1:1. Output exactly that composition.

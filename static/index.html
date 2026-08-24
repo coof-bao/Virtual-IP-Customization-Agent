@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Avatars Studio · 角色设计师 + 绘画师</title>
+  <link rel="stylesheet" href="/styles.css?v=39" />
+</head>
+<body>
+  <div class="app" data-ann-group="Avatars Studio">
+    <header class="topbar">
+      <h1>Avatars Studio</h1>
+      <span class="badge" id="top-badge">角色设计师 · 画布真理源</span>
+      <span class="meta" id="case-meta">未选模式</span>
+      <span class="meta">会话 <span id="sid">—</span></span>
+      <button type="button" id="home-btn" class="home-btn" title="回到首页，重新开始">↺ 回到首页</button>
+    </header>
+    <div class="studio" id="studio">
+      <div class="chat-expand-backdrop" id="chat-expand-backdrop" hidden></div>
+      <aside class="chat-col" id="chat-col" data-ann-group="角色设计师">
+        <div class="chat-hd" id="chat-hd">
+          <div class="chat-hd-brand">
+            <img class="flame-icon" src="/assets/flame-icon.png" alt="" width="22" height="22" />
+            <span class="hd-title" id="chat-hd-label">角色设计师</span>
+            <span class="hd-sub">火焰 · 创作中</span>
+          </div>
+          <button type="button" class="chat-expand-btn" id="chat-expand-btn" title="放大聊天" aria-label="放大聊天">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14H5v5h5v-2H7v-3zm0-4h2V7h3V5H5v5h2zm10 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>
+          </button>
+        </div>
+        <div class="progress-bar" id="step-meta">步骤 <b>1/8</b> · 选择模式</div>
+        <div class="messages" id="messages"></div>
+        <div class="chips" id="chips"></div>
+        <div id="pending-hint" class="pending-hint hidden">⏳ 角色设计师 正在编排…</div>
+        <div class="qr-area" id="qr-area"></div>
+
+        <div class="composer" id="composer">
+          <p class="composer-hint" id="composer-hint">选中文字可批注提建议 · 图片可点开大图</p>
+          <div class="composer-attach hidden" id="composer-attach"></div>
+          <div class="composer-input-row">
+            <textarea id="text-input" class="composer-input" rows="2" placeholder="拖拽或粘贴图片到这里… 也可以描述角色方向，或试试 · 角色设计 · 风格 · 资产" autocomplete="off"></textarea>
+          </div>
+          <div class="composer-row">
+            <button type="button" class="composer-plus" id="plus-btn" title="上传图片">+</button>
+            <span class="composer-sep" aria-hidden="true"></span>
+            <div class="composer-skills">
+              <button type="button" class="skill-pill active" id="skill-role" data-skill="role">⚡ 角色设计 ▾</button>
+              <button type="button" class="skill-pill idle" id="skill-style" data-skill="style">风格</button>
+              <button type="button" class="skill-pill idle" id="skill-asset" data-skill="asset">资产</button>
+            </div>
+            <button type="button" class="composer-send" id="send-btn" title="发送" aria-label="发送">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l8 8h-5v8h-6v-8H4z"/></svg>
+            </button>
+          </div>
+          <input type="file" id="plus-file" accept="image/jpeg,image/png,image/heic,image/heif,.heic,.heif" multiple hidden />
+        </div>
+
+        <!-- AI LIVE 召唤层：Agent 列表弹层（收敛所有 Agent，锚定在输入框上方） -->
+        <div class="agent-panel-backdrop" id="agent-panel-backdrop" hidden></div>
+        <div class="agent-panel" id="agent-panel" role="dialog" aria-modal="true" aria-label="选择 Agent" hidden>
+          <div class="agent-panel-hd">
+            <div>
+              <h3 class="agent-panel-title">⚡ 技能 Skills</h3>
+              <p class="agent-panel-sub">选一个技能接力创作 · AI LIVE 自动接线</p>
+            </div>
+            <div class="agent-panel-hd-actions">
+              <button type="button" class="agent-create-btn" id="agent-create-btn">+ 创建</button>
+              <button type="button" class="agent-panel-close" id="agent-panel-close" aria-label="关闭">×</button>
+            </div>
+          </div>
+          <div class="agent-panel-tabs" id="agent-panel-tabs"></div>
+          <div class="agent-panel-list" id="agent-panel-list"></div>
+        </div>
+      </aside>
+      <main class="canvas-col" data-ann-group="画布">
+        <div class="canvas-hd">
+          <span id="canvas-mode">画布 · <b>欢迎</b></span>
+          <span class="pill" id="revise-pill">返修 3/3</span>
+        </div>
+        <div class="canvas-body" id="canvas-body">
+          <div class="canvas-stage" id="canvas-stage"></div>
+        </div>
+        <div class="canvas-zoombar" id="canvas-zoombar">
+          <button type="button" class="zoom-btn" id="zoom-out" title="缩小" aria-label="缩小">−</button>
+          <span class="zoom-level" id="zoom-level">100%</span>
+          <button type="button" class="zoom-btn" id="zoom-in" title="放大" aria-label="放大">+</button>
+          <button type="button" class="zoom-fit" id="zoom-fit" title="恢复 100%">适应</button>
+        </div>
+      </main>
+    </div>
+  </div>
+  <div id="toast" class="toast hidden"></div>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="关闭">×</button>
+    <img id="lightbox-img" alt="预览" />
+  </div>
+
+  <div class="style-modal-backdrop" id="style-modal-backdrop" hidden></div>
+  <div class="style-modal" id="style-modal" role="dialog" aria-modal="true" aria-labelledby="style-modal-title" hidden>
+    <div class="style-modal-hd">
+      <div>
+        <h2 id="style-modal-title">选择风格</h2>
+        <p class="style-modal-sub" id="style-modal-sub">精选风格 · 按品类筛选 · 点选卡片确定视觉方向</p>
+      </div>
+      <button type="button" class="style-modal-close" id="style-modal-close" aria-label="关闭">×</button>
+    </div>
+    <div class="style-modal-toolbar">
+      <input type="search" id="style-search" class="style-search" placeholder="搜索风格" autocomplete="off" />
+      <div class="style-tabs" id="style-tabs">
+        <button type="button" class="style-tab on" data-tab="all">全部</button>
+        <button type="button" class="style-tab" data-tab="mine">我的</button>
+        <button type="button" class="style-tab" data-tab="recent">最近</button>
+      </div>
+    </div>
+    <div class="style-tag-bar" id="style-tag-bar"></div>
+    <div class="style-grid" id="style-grid"></div>
+    <div class="style-detail" id="style-detail" hidden></div>
+    <div class="style-modal-ft">
+      <span class="style-selected" id="style-selected-label">已选：</span>
+      <button type="button" class="style-confirm-btn" id="style-confirm-btn">确认选择</button>
+    </div>
+  </div>
+
+  <script src="/app.js?v=39"></script>
+  <!-- 点击行为监控（静默·可随时删除本行）→ 收集器见 demo/_track/collector.py -->
+
+<style>
+.ann-pop{position:absolute;z-index:80;background:#15201d;border-radius:9px;padding:9px;box-shadow:0 6px 18px rgba(0,0,0,.32);width:248px}
+.ann-trigger{position:absolute;z-index:85;background:#FF2AC2;color:#fff;border:none;border-radius:8px;padding:6px 12px;font-size:12px;font-weight:800;cursor:pointer;box-shadow:0 4px 12px rgba(255,42,194,.42);white-space:nowrap}
+.ann-pop textarea{width:100%;height:56px;border:none;border-radius:6px;padding:7px;font-size:12.5px;resize:vertical;font-family:inherit;box-sizing:border-box}
+.ann-pop .row{display:flex;gap:6px;margin-top:7px;justify-content:flex-end}
+.ann-pop button{border:none;border-radius:6px;padding:6px 12px;font-size:12px;font-weight:700;cursor:pointer}
+.ann-pop .save{background:#FF2AC2;color:#fff}
+.ann-pop .cancel{background:#3a4a46;color:#cdd6d3}
+mark.cm{background:#fff3bf;border-bottom:2px solid #b8860b;cursor:pointer;border-radius:2px;padding:0 1px}
+#ann-fab{position:fixed;right:20px;bottom:20px;z-index:90;background:#FF2AC2;color:#fff;border:none;border-radius:26px;padding:11px 18px;font-size:13px;font-weight:800;cursor:pointer;box-shadow:0 5px 16px rgba(255,42,194,.42)}
+#ann-panel{position:fixed;right:20px;bottom:66px;z-index:90;width:368px;max-height:74vh;display:none;flex-direction:column;background:#fff;border:1px solid #e6e8e7;border-radius:13px;box-shadow:0 10px 34px rgba(0,0,0,.24);overflow:hidden;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+#ann-panel.open{display:flex}
+#ann-panel .hd{padding:11px 14px;border-bottom:1px solid #e6e8e7;font-weight:800;display:flex;justify-content:space-between;align-items:center}
+#ann-panel .hd span{cursor:pointer;color:#6b6b6b}
+#ann-panel .acts{display:flex;gap:6px;flex-wrap:wrap;padding:9px 12px;border-bottom:1px solid #e6e8e7}
+#ann-panel .acts button{border:1px solid #e6e8e7;background:#fff;border-radius:6px;padding:5px 10px;font-size:11.5px;font-weight:700;cursor:pointer;color:#FF2AC2}
+#ann-list{overflow:auto;padding:4px 0}
+.ann-item{padding:9px 14px;border-bottom:1px solid #f0f2f2;font-size:12.5px}
+.ann-item .sec{color:#FF2AC2;font-weight:800;font-size:11.5px;margin-bottom:2px}
+.ann-item .q{color:#7a7f7d;font-style:italic;margin:3px 0;border-left:2px solid #b8860b;padding-left:7px}
+.ann-item .c{color:#1f2421}
+.ann-item .mini{margin-top:5px;display:flex;gap:12px}
+.ann-item .mini a{color:#2b6cb0;cursor:pointer;font-size:11px;text-decoration:none}
+.ann-empty{padding:22px;text-align:center;color:#6b6b6b;font-size:12.5px;line-height:1.7}
+</style>
+<script>
+(function(){
+var ANN_KEY='ann::'+location.pathname;
+function get(){try{return JSON.parse(localStorage.getItem(ANN_KEY))||[];}catch(e){return[];}}
+function set(a){localStorage.setItem(ANN_KEY,JSON.stringify(a));}
+function uid(){return 'c'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);}
+function esc(s){return (s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function toast(m){var t=document.createElement('div');t.textContent=m;t.style.cssText='position:fixed;left:50%;top:18px;transform:translateX(-50%);background:#15201d;color:#fff;padding:9px 16px;border-radius:8px;z-index:120;font-size:12.5px';document.body.appendChild(t);setTimeout(function(){t.remove();},1900);}
+function openPanel(o){document.getElementById('ann-panel').classList.toggle('open',o);}
+window.__annOpen=openPanel;
+function groupOf(node){var el=node&&node.nodeType===3?node.parentElement:node;var g=el&&el.closest?el.closest('[data-ann-group]'):null;return g?g.getAttribute('data-ann-group'):'';}
+function headingOf(node){var el=node&&node.nodeType===3?node.parentElement:node;if(!el)return '(顶部)';var scope=(el.closest&&el.closest('[data-ann-group]'))||document.body;var hs=[].slice.call(scope.querySelectorAll('h1,h2,h3,h4'));var res=null;for(var i=0;i<hs.length;i++){var p=el.compareDocumentPosition(hs[i]);if(p&Node.DOCUMENT_POSITION_PRECEDING)res=hs[i];else if(p&Node.DOCUMENT_POSITION_FOLLOWING)break;}return res?res.textContent.trim():'(顶部)';}
+function hl(range,id){try{var m=document.createElement('mark');m.className='cm';m.dataset.cid=id;range.surroundContents(m);m.title='点击查看评论';m.onclick=function(){openPanel(true);var el=document.querySelector('.ann-item[data-cid="'+id+'"]');if(el){el.scrollIntoView({block:'center'});el.style.background='#fff8e1';setTimeout(function(){el.style.background='';},1300);}};return true;}catch(e){return false;}}
+function reHl(quote,id){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),n;while(n=w.nextNode()){if(n.parentElement&&(n.parentElement.tagName==='MARK'||n.parentElement.closest('#ann-panel,.ann-pop,#ann-fab')))continue;var i=n.nodeValue.indexOf(quote);if(i>-1){var r=document.createRange();r.setStart(n,i);r.setEnd(n,i+quote.length);return hl(r,id);}}return false;}
+var pop,trig,curRange,curText;
+function hidePop(){if(pop){pop.remove();pop=null;}}
+function hideTrig(){if(trig){trig.remove();trig=null;}}
+document.addEventListener('mousedown',function(e){if(pop&&!pop.contains(e.target))hidePop();if(trig&&!trig.contains(e.target))hideTrig();});
+document.addEventListener('mouseup',function(e){
+  if(e.target.closest&&(e.target.closest('.ann-pop')||e.target.closest('.ann-trigger')||e.target.closest('#ann-panel')||e.target.closest('#ann-fab')))return;
+  setTimeout(function(){var s=window.getSelection();var t=s?s.toString().trim():'';if(t.length<2||!s||!s.rangeCount){hideTrig();return;}curText=t;curRange=s.getRangeAt(0).cloneRange();var r=s.getRangeAt(0).getBoundingClientRect();showTrigger(r.right+scrollX,r.bottom+scrollY);},1);
+});
+function showTrigger(x,y){hidePop();hideTrig();trig=document.createElement('button');trig.className='ann-trigger';trig.type='button';trig.textContent='✍️ 批注';trig.style.left=Math.max(8,Math.min(x,scrollX+innerWidth-96))+'px';trig.style.top=(y+6)+'px';trig.addEventListener('mousedown',function(ev){ev.preventDefault();ev.stopPropagation();});trig.onclick=function(ev){ev.stopPropagation();var rx=parseFloat(trig.style.left),ry=parseFloat(trig.style.top);hideTrig();showPop(rx,ry);};document.body.appendChild(trig);}
+function showPop(x,y){hidePop();pop=document.createElement('div');pop.className='ann-pop';pop.style.left=Math.max(8,Math.min(x,scrollX+innerWidth-258))+'px';pop.style.top=(y+6)+'px';pop.innerHTML='<textarea placeholder="对所选文字的修改建议…"></textarea><div class="row"><button class="cancel">取消</button><button class="save">保存评论</button></div>';document.body.appendChild(pop);var ta=pop.querySelector('textarea');ta.focus();pop.querySelector('.cancel').onclick=hidePop;pop.querySelector('.save').onclick=function(){var c=ta.value.trim();if(!c){ta.focus();return;}save(c);hidePop();};ta.addEventListener('keydown',function(ev){if((ev.metaKey||ev.ctrlKey)&&ev.key==='Enter'){var c=ta.value.trim();if(c){save(c);hidePop();}}});}
+function save(comment){var id=uid();var ok=hl(curRange,id);var a=get();a.push({id:id,group:groupOf(curRange.startContainer),section:headingOf(curRange.startContainer),quote:curText,comment:comment,ts:Date.now(),hl:ok});set(a);render();openPanel(true);toast('已记录评论');}
+function goto(it){var m=document.querySelector('mark.cm[data-cid="'+it.id+'"]');if(m){m.scrollIntoView({block:'center',behavior:'smooth'});m.style.outline='2px solid #c0392b';setTimeout(function(){m.style.outline='';},1500);}}
+function del(id){set(get().filter(function(x){return x.id!==id;}));var m=document.querySelector('mark.cm[data-cid="'+id+'"]');if(m){var p=m.parentNode;while(m.firstChild)p.insertBefore(m.firstChild,m);p.removeChild(m);if(p.normalize)p.normalize();}render();}
+function render(){var list=document.getElementById('ann-list'),a=get();document.getElementById('ann-count').textContent=a.length;if(!a.length){list.innerHTML='<div class="ann-empty">还没有评论。<br>在正文里<strong>选中任意文字</strong>即可写修改建议。</div>';return;}list.innerHTML='';a.forEach(function(it){var d=document.createElement('div');d.className='ann-item';d.dataset.cid=it.id;var tag=it.group?'['+esc(it.group)+'] ':'';d.innerHTML='<div class="sec">'+tag+esc(it.section)+'</div><div class="q">“'+esc(it.quote)+'”</div><div class="c">'+esc(it.comment)+'</div><div class="mini"><a class="go">定位</a><a class="del">删除</a></div>';d.querySelector('.go').onclick=function(){goto(it);};d.querySelector('.del').onclick=function(){del(it.id);};list.appendChild(d);});}
+function toMD(){var a=get();if(!a.length)return '（暂无评论）';var g={};a.forEach(function(it){var k=(it.group?it.group+' ｜ ':'')+it.section;(g[k]=g[k]||[]).push(it);});var o='# 批注汇总（'+a.length+' 条）\n\n';Object.keys(g).forEach(function(k){o+='## '+k+'\n';g[k].forEach(function(it){o+='- 引文：“'+it.quote+'”\n  - 建议：'+it.comment+'\n';});o+='\n';});return o;}
+function copyMD(){var t=toMD();if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){toast('已复制 Markdown');},function(){prompt('复制以下内容：',t);});}else{prompt('复制以下内容：',t);}}
+function expJSON(){var b=new Blob([JSON.stringify(get(),null,2)],{type:'application/json'});var u=URL.createObjectURL(b);var x=document.createElement('a');x.href=u;x.download='批注.json';x.click();URL.revokeObjectURL(u);}
+function clr(){if(confirm('清空所有评论？')){set([]);document.querySelectorAll('mark.cm').forEach(function(m){var p=m.parentNode;while(m.firstChild)p.insertBefore(m.firstChild,m);p.removeChild(m);});render();}}
+function init(){var fab=document.createElement('button');fab.id='ann-fab';fab.innerHTML='💬 评论 <span id="ann-count">0</span>';fab.onclick=function(){openPanel(!document.getElementById('ann-panel').classList.contains('open'));};document.body.appendChild(fab);var p=document.createElement('div');p.id='ann-panel';p.innerHTML='<div class="hd">批注 / 修改建议<span>✕</span></div><div class="acts"><button id="b-md">复制 Markdown</button><button id="b-json">导出 JSON</button><button id="b-clr">清空</button></div><div id="ann-list"></div>';document.body.appendChild(p);p.querySelector('.hd span').onclick=function(){openPanel(false);};document.getElementById('b-md').onclick=copyMD;document.getElementById('b-json').onclick=expJSON;document.getElementById('b-clr').onclick=clr;get().forEach(function(it){if(it.hl!==false)reHl(it.quote,it.id);});render();}
+if(document.readyState!=='loading')init();else window.addEventListener('DOMContentLoaded',init);
+})();
+</script>
+</body>
+</html>

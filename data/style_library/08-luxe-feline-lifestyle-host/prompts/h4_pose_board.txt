@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic luxe feline lifestyle host pose board, same elegant realistic cat, cream-gray luxury interior DNA, soft editorial lighting, marble-and-gold accents, clean reference-sheet layout with no labels.
+
+Create a square 2x2 pose board showing four small variants of the same realistic luxury cat host: seated on sofa facing camera, looking down at an unbranded product, profile pose beside vanity, relaxed elegant lounge pose. Maintain consistent fur, scale, warm cream palette, and premium lifestyle staging in each panel. No text labels or graphic UI.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, plush toy look, chibi style, cartoon style, human hands, labels, speech bubbles, inconsistent cat identity, distorted paws, extra tails, busy background, low-quality artifacts.
+
+Aspect ratio: 1:1. Output exactly that composition.

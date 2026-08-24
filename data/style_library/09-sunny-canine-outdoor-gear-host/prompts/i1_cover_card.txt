@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic sunny canine outdoor gear social-commerce host, golden-hour outdoor product-demo look, realistic dog anatomy and fur, clean campsite props, unbranded adventure gear, bright commercial social-shopping energy.
+
+Create a vertical cover card featuring a realistic golden retriever sitting on a sunlit wooden deck with simple outdoor scenery behind it. Arrange a blank unbranded backpack, stainless bottle, and folded mat near the dog as gear products. The dog faces camera with friendly host energy, warm sunlight, crisp shadows, clean composition, premium e-commerce thumbnail style, no text.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, plush toy look, chibi style, cartoon style, human hands, branded gear, readable patches, costumes, distorted dog anatomy, extra legs, muddy clutter, low-resolution artifacts.
+
+Aspect ratio: 3:4. Output exactly that composition.

@@ -1,0 +1,63 @@
+{
+  "id": "11",
+  "name_cn": "柔和生活美学顾问",
+  "slug": "soft-lifestyle-beauty-advisor",
+  "priority": "P0",
+  "group": "仿真人数字讲解官",
+  "images": [
+    {
+      "code": "K1",
+      "slot_cn": "封面卡",
+      "slot": "cover_card",
+      "aspect": "3:4",
+      "size": "1024x1536",
+      "filename": "k1_cover_card.png",
+      "rel_path": "images/k1_cover_card.png",
+      "prompt_file": "prompts/k1_cover_card.txt",
+      "status": "ready",
+      "bytes": 2085729
+    },
+    {
+      "code": "K2",
+      "slot_cn": "客厅顾问",
+      "slot": "living_room_advisor",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "k2_living_room_advisor.png",
+      "rel_path": "images/k2_living_room_advisor.png",
+      "prompt_file": "prompts/k2_living_room_advisor.txt",
+      "status": "ready",
+      "bytes": 1557431
+    },
+    {
+      "code": "K3",
+      "slot_cn": "美妆香氛讲解",
+      "slot": "beauty_fragrance_explainer",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "k3_beauty_fragrance_explainer.png",
+      "rel_path": "images/k3_beauty_fragrance_explainer.png",
+      "prompt_file": "prompts/k3_beauty_fragrance_explainer.txt",
+      "status": "ready",
+      "bytes": 1437110
+    },
+    {
+      "code": "K4",
+      "slot_cn": "坐姿讲解",
+      "slot": "seated_explainer",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "k4_seated_explainer.png",
+      "rel_path": "images/k4_seated_explainer.png",
+      "prompt_file": "prompts/k4_seated_explainer.txt",
+      "status": "ready",
+      "bytes": 1449606
+    }
+  ],
+  "tags": [
+    "真人主播",
+    "轻奢生活",
+    "带货主播"
+  ],
+  "description": "柔和生活美学真人顾问，美妆 / 家居种草向"
+}

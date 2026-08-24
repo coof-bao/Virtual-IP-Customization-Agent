@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Friendly farm mascot digital host style, approachable animal-based character, clean rounded 3D design, warm agricultural colors, soft fur or feathers, trustworthy livestream presenter energy, bright natural light, simple farm-to-commerce environment, wholesome and professional, not military, not blind-box edgy.
+
+Create a 3:4 vertical cover card image of a neutral demo farm mascot host named "Milo Field", a friendly young rooster mascot with soft golden feathers, rounded beak, small green vest, and expressive trustworthy eyes. The character stands in a clean modern farm setting with warm sunlight, wooden crates, and soft green background. It should feel suitable for agricultural product livestreaming and social-commerce style library display. No text.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked characters, no military gear, no grimdark mood, no blind-box toy pedestal, no scary animal expression, no clutter.
+
+Aspect ratio: 3:4. Output exactly that composition.

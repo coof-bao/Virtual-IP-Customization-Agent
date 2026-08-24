@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Neo art-toy monster character style, expressive creature design, gallery collectible energy, bold silhouette, tactile fur or sculptural surface, vivid accent color, slightly weird but charming expression, clean art direction, hybrid 2D concept art and premium 3D toy rendering, strong personality without horror gore.
+
+Create a 1:1 square image of a neutral demo art-toy monster sitting in a modern collector room. The room has a low sofa, art posters without readable text, vinyl toy shelves, a concrete floor, and warm gallery lighting. The monster is a compact fuzzy red-orange cat-like creature with big curious eyes and oversized paws, placed as the main collectible IP character. The scene should feel stylish, urban, and commercial.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no readable poster text, no trademarked characters, no blood, no horror gore, no clutter, no human model.
+
+Aspect ratio: 1:1. Output exactly that composition.

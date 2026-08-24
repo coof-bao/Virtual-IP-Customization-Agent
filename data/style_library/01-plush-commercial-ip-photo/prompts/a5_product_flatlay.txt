@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Premium commercial plush IP photography, soft tactile fur, believable seams and embroidery, high-end e-commerce product lighting, gentle rounded shapes, realistic plush material, clean studio background, warm softbox reflections, no over-cute deformation, preserve toy-like proportions and product credibility.
+
+Create a 1:1 square top-down flat lay image of neutral demo plush merchandise: a soft beige plush bear, a small fabric scarf accessory, a plush paw keychain, a folded cream blanket, and a simple recyclable product box without any text. Arrange them neatly on a warm ivory background. Use premium product photography lighting, realistic fabric fibers, gentle shadows, and a clean commercial catalog feeling.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no barcode, no trademarked characters, no messy layout, no plastic shine, no unrealistic scale.
+
+Aspect ratio: 1:1. Output exactly that composition.

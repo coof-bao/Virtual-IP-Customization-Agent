@@ -1,0 +1,79 @@
+{
+  "id": "03",
+  "slug": "grimdark-sci-fi-collectible",
+  "name_cn": "暗黑科幻兵人收藏摄影",
+  "priority": "P0",
+  "tags": [
+    "科幻兵人",
+    "写实",
+    "收藏摆件"
+  ],
+  "image_count": 5,
+  "images": [
+    {
+      "code": "E1",
+      "slot_cn": "封面卡",
+      "slot": "cover_card",
+      "aspect": "3:4",
+      "size": "1023x1364",
+      "filename": "e1_cover_card.png",
+      "rel_path": "images/e1_cover_card.png",
+      "prompt_file": "prompts/e1_cover_card.txt",
+      "status": "ready",
+      "bytes": 2057979
+    },
+    {
+      "code": "E2",
+      "slot_cn": "兵人角色",
+      "slot": "figure_character",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "e2_figure_character.png",
+      "rel_path": "images/e2_figure_character.png",
+      "prompt_file": "prompts/e2_figure_character.txt",
+      "status": "ready",
+      "bytes": 1367979
+    },
+    {
+      "code": "E3",
+      "slot_cn": "机械宠",
+      "slot": "mech_pet",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "e3_mech_pet.png",
+      "rel_path": "images/e3_mech_pet.png",
+      "prompt_file": "prompts/e3_mech_pet.txt",
+      "status": "ready",
+      "bytes": 1454312
+    },
+    {
+      "code": "E4",
+      "slot_cn": "废土景观",
+      "slot": "wasteland_landscape",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "e4_wasteland_landscape.png",
+      "rel_path": "images/e4_wasteland_landscape.png",
+      "prompt_file": "prompts/e4_wasteland_landscape.txt",
+      "status": "ready",
+      "bytes": 1396239
+    },
+    {
+      "code": "E5",
+      "slot_cn": "商品俯视",
+      "slot": "product_flatlay",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "e5_product_flatlay.png",
+      "rel_path": "images/e5_product_flatlay.png",
+      "prompt_file": "prompts/e5_product_flatlay.txt",
+      "status": "ready",
+      "bytes": 2190682
+    }
+  ],
+  "cover": "images/e1_cover_card.png",
+  "preview": "images/e1_cover_card.png",
+  "status": "ready",
+  "ready_count": 5,
+  "description": "写实硬核科幻兵人，男性向收藏摆件品类"
+}

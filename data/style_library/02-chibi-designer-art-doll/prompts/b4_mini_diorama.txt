@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Chibi designer art-doll collectible style, blind-box toy aesthetics, oversized head with balanced cute proportions, glossy vinyl mixed with soft matte paint, delicate blush, expressive eyes, pastel emotional palette, collectible display lighting, premium toy photography, clean and polished, not childish cartoon.
+
+Create a 1:1 square miniature diorama scene for a neutral demo chibi art-doll series. Show three small cat-rabbit designer figures in a dreamy pastel bedroom diorama: a tiny bed, moon-shaped lamp, miniature rug, and translucent display shelves. Figures should have consistent glossy vinyl texture, soft matte painted details, delicate blush, and emotional collectible expressions. Use clean studio lighting and shallow depth of field.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked characters, no real children, no overfilled scene, no low-quality toy plastic, no distorted perspective.
+
+Aspect ratio: 1:1. Output exactly that composition.

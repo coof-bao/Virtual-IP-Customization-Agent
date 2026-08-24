@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic luxury cat beauty-and-lifestyle explainer, elegant vanity setting, cream marble surface, realistic feline host, soft gold rim light, clean unbranded social-commerce product demo.
+
+Create a square image of a realistic fluffy cream cat seated beside a minimalist vanity mirror, looking toward a blank unbranded cosmetic jar and bottle arranged on a marble vanity surface. The cat appears to be calmly explaining the product through posture and gaze, with polished reflections, warm highlights, neutral luxury styling, and no text.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, plush toy look, chibi style, cartoon style, human hands, readable product labels, makeup brand marks, unnatural cat clothing, distorted anatomy, cluttered vanity, low-resolution artifacts.
+
+Aspect ratio: 1:1. Output exactly that composition.

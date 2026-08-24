@@ -1,0 +1,961 @@
+{
+  "product": "Avatars Studio Demo",
+  "version": "20260816",
+  "built_at": "2026-08-15T18:18:58.264498+00:00",
+  "python": "3.9+",
+  "files": [
+    {
+      "path": "DEPENDENCIES.md",
+      "bytes": 2465,
+      "sha256": "a57e251bb934e1920eadde2b293ae7ddae9be900b415d90c3b5922f91d3b6f93"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2721,
+      "sha256": "cd44dbf93dff8a71fc2aac7d7ffcf764d79a8a8a84e7786bf690d3f5950ab590"
+    },
+    {
+      "path": "configure.command",
+      "bytes": 737,
+      "sha256": "bac8a990b3c302adc87998c3d3e551b248d89ee20ac121730473391661600615"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 90,
+      "sha256": "f156e5f6362fa620013c8a78c9dc5561c44e0ec2dfd122f44f368fa2fd6dc479"
+    },
+    {
+      "path": "setup.command",
+      "bytes": 1552,
+      "sha256": "178fb8e3bdec71efb6e75782f58c1442f52302b20d3d85fdd77f5ae1040271a8"
+    },
+    {
+      "path": "start.command",
+      "bytes": 99,
+      "sha256": "7b8cb45474f361f16ef5819fc8a0ee74f0e97bef156e068d6019f61614f63531"
+    },
+    {
+      "path": "start.sh",
+      "bytes": 1326,
+      "sha256": "4faec09992befc457093711c59934e23b3807efcbda5616adb0ad14c7e7c0e0d"
+    },
+    {
+      "path": "scripts/build_delivery.py",
+      "bytes": 7253,
+      "sha256": "42af7fe7837338043dde3f25a3de611c63b76643051bebd72806a853666c3f0a"
+    },
+    {
+      "path": "scripts/check_environment.py",
+      "bytes": 5662,
+      "sha256": "5670a58b94dd07bc118db5ff8938a31cf219f06412868d72d8ba2afa0cc80325"
+    },
+    {
+      "path": "scripts/smoke_test.py",
+      "bytes": 3939,
+      "sha256": "ceb360a0e1d17d24c5f5c718fc1540cb67a080cf058f79e3b4f8163e17c5e7e4"
+    },
+    {
+      "path": "data/gifford/board_prompt.txt",
+      "bytes": 2684,
+      "sha256": "ea1e1d64507752f88011531a62b6e3bc31497264be4ad74d3e16edc21d4454df"
+    },
+    {
+      "path": "data/gifford/character-brief.json",
+      "bytes": 2577,
+      "sha256": "c7cce272a708fbd64e04ec4c60281e4f412506fc52769806ad3ee45d7761311b"
+    },
+    {
+      "path": "data/merchants/joyprotyn/_feishu_export/parsed-products.json",
+      "bytes": 1569,
+      "sha256": "2819db67cc144a2bb03300d6c1bf3567e0cc9960189ca14e36d78854ae211c42"
+    },
+    {
+      "path": "data/merchants/joyprotyn/products/black-soldier-fly/images/product_listing.jpeg",
+      "bytes": 145839,
+      "sha256": "70785b5b668be0d0f815bf5c0f8a452c02327fc03636d54a490f25c1f94875ee"
+    },
+    {
+      "path": "data/merchants/joyprotyn/products/herbal-guard/images/product_listing.jpeg",
+      "bytes": 142260,
+      "sha256": "d4edea2151a9eadd95c1d1872363cc0f03f08579a3a7e4d26aadaf6bffe58da3"
+    },
+    {
+      "path": "data/merchants/joyprotyn/products/mealworms/images/product_listing.jpeg",
+      "bytes": 143507,
+      "sha256": "7869d4bd7b71447bbd601dd8e8f5b38cc6d8c8668c6387f8a9d701db20006d40"
+    },
+    {
+      "path": "data/merchants/joyprotyn/schemes/buzz_calci/character-brief.json",
+      "bytes": 1783,
+      "sha256": "8b08f1cc421b2bdba3d3a3865951b75d4ed882f60c18e3ce6ff703d0fd66e5a3"
+    },
+    {
+      "path": "data/merchants/joyprotyn/schemes/buzz_calci/concept-brief.json",
+      "bytes": 1071,
+      "sha256": "ea3b2ccaa96d493ee6277907dd7d924e9b52a875d160dea80377bc9a136aa512"
+    },
+    {
+      "path": "data/merchants/joyprotyn/schemes/clucky_joy/character-brief.json",
+      "bytes": 1804,
+      "sha256": "685568513e7bedb67ae822e7d05cadd3c8ac46cdb97d0195c91bbb4424d24f29"
+    },
+    {
+      "path": "data/merchants/joyprotyn/schemes/clucky_joy/concept-brief.json",
+      "bytes": 1094,
+      "sha256": "dfc00824c8501a9e33893fce3e27caa6c67ba8d28ac66231191fb39e44a5a8b3"
+    },
+    {
+      "path": "data/style_library/01-plush-commercial-ip-photo/images/a1_cover_card.png",
+      "bytes": 1834990,
+      "sha256": "18986e9e93a0be56a8ab7ea2c93f75ac9085080161be74dc52a125785339843d"
+    },
+    {
+      "path": "data/style_library/01-plush-commercial-ip-photo/images/a2_character.png",
+      "bytes": 1301658,
+      "sha256": "7f6538496857fd1ac79c8ad6728a8cb5fd0402177d469b86e3fc606d6acc51f2"
+    },
+    {
+      "path": "data/style_library/01-plush-commercial-ip-photo/images/a3_pet.png",
+      "bytes": 1389798,
+      "sha256": "5798575275ccbbdb1130148bbe6888b2607e0581424482fcda7e399fb4a0b051"
+    },
+    {
+      "path": "data/style_library/01-plush-commercial-ip-photo/images/a4_live_corner.png",
+      "bytes": 1603860,
+      "sha256": "bc155585fcb225202e0644f70ee45fd6fcf65ba600a409fd29b0e113e0efaa1f"
+    },
+    {
+      "path": "data/style_library/01-plush-commercial-ip-photo/images/a5_product_flatlay.png",
+      "bytes": 1521011,
+      "sha256": "cc8a56bc6074abb297bdebb7e03526fa2eb5f706e00fc8a3301f919c3d4aeade"
+    },
+    {
+      "path": "data/style_library/01-plush-commercial-ip-photo/prompts/a1_cover_card.txt",
+      "bytes": 1060,
+      "sha256": "984394b37fc79c411d20b9eb286e39e2237627d172605342dc3392aa783aa737"
+    },
+    {
+      "path": "data/style_library/01-plush-commercial-ip-photo/prompts/a2_character.txt",
+      "bytes": 1053,
+      "sha256": "f4272ed9ddeb85be7f20ffce5777b601f97930f4fc51a064f58fc572566f1c83"
+    },
+    {
+      "path": "data/style_library/01-plush-commercial-ip-photo/prompts/a3_pet.txt",
+      "bytes": 1026,
+      "sha256": "e4e473fa714d98af46bee2d25f9acf62012d01431fa30843e3f075c21c9cd10d"
+    },
+    {
+      "path": "data/style_library/01-plush-commercial-ip-photo/prompts/a4_live_corner.txt",
+      "bytes": 1032,
+      "sha256": "3a30f7e900be3d65c9661e324a7fa69838ca2da9a92d19a8b7eb6a2417330bcd"
+    },
+    {
+      "path": "data/style_library/01-plush-commercial-ip-photo/prompts/a5_product_flatlay.txt",
+      "bytes": 985,
+      "sha256": "abf63944c42499012e532cef8722950c170384cb7340296c04276490c1050083"
+    },
+    {
+      "path": "data/style_library/01-plush-commercial-ip-photo/style-manifest.json",
+      "bytes": 2059,
+      "sha256": "be56d3fde723cd5febba7ce00f5b8ab0e4c42b8440a384d31c434ed7906ea23a"
+    },
+    {
+      "path": "data/style_library/02-chibi-designer-art-doll/images/b1_cover_card.png",
+      "bytes": 1423681,
+      "sha256": "90562f71d4da8c23d3b4805a5a529084c11d0ed8bd11b5d89b8c0461624b8a3a"
+    },
+    {
+      "path": "data/style_library/02-chibi-designer-art-doll/images/b2_character.png",
+      "bytes": 1180247,
+      "sha256": "f51170cef83261fb554ff47d78f3e047f945b3cd9d0ac4d82dcf85f4ca2345a7"
+    },
+    {
+      "path": "data/style_library/02-chibi-designer-art-doll/images/b3_pet.png",
+      "bytes": 1261607,
+      "sha256": "6a2353f7f0b85565ce518a63f679ea1113badf137f302aec4aed716696eeab61"
+    },
+    {
+      "path": "data/style_library/02-chibi-designer-art-doll/images/b4_mini_diorama.png",
+      "bytes": 1304058,
+      "sha256": "4358db557de314b131f567971ef863651a307f85ebe0c3c3fb7dc85e77ac735c"
+    },
+    {
+      "path": "data/style_library/02-chibi-designer-art-doll/images/b5_blindbox_lineup.png",
+      "bytes": 1286048,
+      "sha256": "7cf32a14d6f5b49f389a72985c3e382acff778d58d4c7cc263d70750886c6d02"
+    },
+    {
+      "path": "data/style_library/02-chibi-designer-art-doll/prompts/b1_cover_card.txt",
+      "bytes": 1045,
+      "sha256": "a023de0cac0fa8ad9db8f6ed7ae2a3d7b6d74c8fd9f076e6c325e3d464cc9e19"
+    },
+    {
+      "path": "data/style_library/02-chibi-designer-art-doll/prompts/b2_character.txt",
+      "bytes": 1004,
+      "sha256": "219b396dadf8b59b76dcd4488b7a5db4483b4c2a8887fff196c652afd828a853"
+    },
+    {
+      "path": "data/style_library/02-chibi-designer-art-doll/prompts/b3_pet.txt",
+      "bytes": 986,
+      "sha256": "9814a077c132a8b3a64839962375caeed7fdb0bb7159c0bbe0e2a2ec3b747d58"
+    },
+    {
+      "path": "data/style_library/02-chibi-designer-art-doll/prompts/b4_mini_diorama.txt",
+      "bytes": 1040,
+      "sha256": "9c0ffb65c93de2766913438ba7d7bc72d7f8bebf37f0157add985407a2f74fe8"
+    },
+    {
+      "path": "data/style_library/02-chibi-designer-art-doll/prompts/b5_blindbox_lineup.txt",
+      "bytes": 1022,
+      "sha256": "3dcb560f8081e957fc845959b426e110603a626d51b14242726277bcd1503d8f"
+    },
+    {
+      "path": "data/style_library/02-chibi-designer-art-doll/style-manifest.json",
+      "bytes": 2043,
+      "sha256": "e94385fa9d58f1433d97ec18a8afb4512d16c2f43501b3a24f00782a3d0ecd0a"
+    },
+    {
+      "path": "data/style_library/03-grimdark-sci-fi-collectible/images/e1_cover_card.png",
+      "bytes": 2057979,
+      "sha256": "9305a829427bbc7be5319c5d1388f3563cdef9ec4aeb12455c4fcc51e498f316"
+    },
+    {
+      "path": "data/style_library/03-grimdark-sci-fi-collectible/images/e2_figure_character.png",
+      "bytes": 1367979,
+      "sha256": "e94c13614111642075263ad016f372282fa281fff10fc3bbe85a44372ef04110"
+    },
+    {
+      "path": "data/style_library/03-grimdark-sci-fi-collectible/images/e3_mech_pet.png",
+      "bytes": 1454312,
+      "sha256": "edeba7a91b1d72509b6878d90f2f29014554f082f76d891f77dc64df680cfb3e"
+    },
+    {
+      "path": "data/style_library/03-grimdark-sci-fi-collectible/images/e4_wasteland_landscape.png",
+      "bytes": 1396239,
+      "sha256": "0d2e7dd69925f1dce5bdbf7e4e2651c3505085f36f1739af74a1e661b12d9683"
+    },
+    {
+      "path": "data/style_library/03-grimdark-sci-fi-collectible/images/e5_product_flatlay.png",
+      "bytes": 2190682,
+      "sha256": "48d061f40dd494d7be1671f59257d83cec8e2b18b58e137b692bd83a9dd5f8b5"
+    },
+    {
+      "path": "data/style_library/03-grimdark-sci-fi-collectible/prompts/e1_cover_card.txt",
+      "bytes": 1063,
+      "sha256": "bd68dea2aca49291dd5b941b4684488104871eb704f98f2bb8fcd5da35b684cf"
+    },
+    {
+      "path": "data/style_library/03-grimdark-sci-fi-collectible/prompts/e2_figure_character.txt",
+      "bytes": 1038,
+      "sha256": "74cbf6dd26b5c99a4320fe873909a570cd61cb29a9593bb2a39c857d76b241fb"
+    },
+    {
+      "path": "data/style_library/03-grimdark-sci-fi-collectible/prompts/e3_mech_pet.txt",
+      "bytes": 1040,
+      "sha256": "2f9b513b35b52133617e3365c4a66e7975d33562a4cd6277fe2eba99954c6acf"
+    },
+    {
+      "path": "data/style_library/03-grimdark-sci-fi-collectible/prompts/e4_wasteland_landscape.txt",
+      "bytes": 1062,
+      "sha256": "0487ce5c4a04d3a18f32767ba7e42d15175aa1f7c0a98e99ccf52d5c536d5813"
+    },
+    {
+      "path": "data/style_library/03-grimdark-sci-fi-collectible/prompts/e5_product_flatlay.txt",
+      "bytes": 1054,
+      "sha256": "372f9f1b798289396cedf85b526b8e7b08618c911ccaf4486fe58fc415ccdebb"
+    },
+    {
+      "path": "data/style_library/03-grimdark-sci-fi-collectible/style-manifest.json",
+      "bytes": 2130,
+      "sha256": "3f0cfced04cf64003d78224367e04ca48dad6d3bca2b546e8a9968a2fa0b6593"
+    },
+    {
+      "path": "data/style_library/04-neo-art-monster-character/images/c1_cover_card.png",
+      "bytes": 2161123,
+      "sha256": "ef467d6fce397db60adccd86cb977c71a66de9925be04dd356f23e38a560f8b3"
+    },
+    {
+      "path": "data/style_library/04-neo-art-monster-character/images/c2_character.png",
+      "bytes": 1516708,
+      "sha256": "4034c1063a32f58cdab2169aeee1d88719e4b1903fe8345b474f8293004973be"
+    },
+    {
+      "path": "data/style_library/04-neo-art-monster-character/images/c3_expression_board.png",
+      "bytes": 1123507,
+      "sha256": "0547117eedf1c754ecfb820839aec0d278617aa82938198c9f08db0a3b2df0af"
+    },
+    {
+      "path": "data/style_library/04-neo-art-monster-character/images/c4_trendy_interior.png",
+      "bytes": 1540292,
+      "sha256": "9343429930a3608230da29fd3e53da47c5ea3c33c4c093417e42bd6a74d957f0"
+    },
+    {
+      "path": "data/style_library/04-neo-art-monster-character/prompts/c1_cover_card.txt",
+      "bytes": 993,
+      "sha256": "1613cd42542fd02e068effe23e830c194c9e93fc55a5cfaaf639bb7ed6a2f4c5"
+    },
+    {
+      "path": "data/style_library/04-neo-art-monster-character/prompts/c2_character.txt",
+      "bytes": 1028,
+      "sha256": "359c98c244ef2fa767d8134b6b2ee9ed29c1ad8cd4056c99708c85ac45893680"
+    },
+    {
+      "path": "data/style_library/04-neo-art-monster-character/prompts/c3_expression_board.txt",
+      "bytes": 1068,
+      "sha256": "705b64d8d80ea58ee747ca822d8bbf4beef246b7954eba489950e4d0fb050be7"
+    },
+    {
+      "path": "data/style_library/04-neo-art-monster-character/prompts/c4_trendy_interior.txt",
+      "bytes": 1016,
+      "sha256": "98a0063d0af72373d625cabc92d1b99595b477f557da2ba1bdb8fd40d97c4db2"
+    },
+    {
+      "path": "data/style_library/04-neo-art-monster-character/style-manifest.json",
+      "bytes": 1769,
+      "sha256": "50952ba6e8fddff81a4c6e7e7f8627836bb652334da9d014eb1608623283fe00"
+    },
+    {
+      "path": "data/style_library/05-handmade-stopmotion-textile/images/d1_cover_card.png",
+      "bytes": 2017453,
+      "sha256": "a451f95dc0b2217944ca70821d048714a0d3cf033528c7eb18566acedb1b65e7"
+    },
+    {
+      "path": "data/style_library/05-handmade-stopmotion-textile/images/d2_character.png",
+      "bytes": 1780445,
+      "sha256": "5aedbecd16b46c7f369d272f68b33ada5c5c11da7d6ed7b98399d524dfcf3244"
+    },
+    {
+      "path": "data/style_library/05-handmade-stopmotion-textile/images/d3_pet.png",
+      "bytes": 1730516,
+      "sha256": "b3c271bedb61760d12e6084a04d4c3eb98ce51816349ac306f4fdc0ed77997d4"
+    },
+    {
+      "path": "data/style_library/05-handmade-stopmotion-textile/images/d4_cozy_interior.png",
+      "bytes": 1774221,
+      "sha256": "f2f60f83a32f9cc054e97ed590232027f59b5b5dee1c2ee26e06fb4aa67e7bb5"
+    },
+    {
+      "path": "data/style_library/05-handmade-stopmotion-textile/prompts/d1_cover_card.txt",
+      "bytes": 1007,
+      "sha256": "faf7bbc510876c97b5595d496fbb7a7cd31e03a65edc1c2731ffd68c1a76dfe7"
+    },
+    {
+      "path": "data/style_library/05-handmade-stopmotion-textile/prompts/d2_character.txt",
+      "bytes": 992,
+      "sha256": "f23306200804c73998a5fdf8f7814ece26f6a7b77fd195e817b87a7fe3899d6c"
+    },
+    {
+      "path": "data/style_library/05-handmade-stopmotion-textile/prompts/d3_pet.txt",
+      "bytes": 975,
+      "sha256": "84c75bb35b660283f3a6a7a65888aa0e8104e8242b166cc2698264af9c750aae"
+    },
+    {
+      "path": "data/style_library/05-handmade-stopmotion-textile/prompts/d4_cozy_interior.txt",
+      "bytes": 1002,
+      "sha256": "d0461d5d30cc540a619f1801a4155d49d383adc674caf75409b3dfbfb028795f"
+    },
+    {
+      "path": "data/style_library/05-handmade-stopmotion-textile/style-manifest.json",
+      "bytes": 1709,
+      "sha256": "060dbd6a79bad4c45457b2502754928d6cdc73c731f100126d1f137caf1bfe9c"
+    },
+    {
+      "path": "data/style_library/06-friendly-farm-mascot-host/images/f1_cover_card.png",
+      "bytes": 2226665,
+      "sha256": "a0b398563622e4b35d606be2480b8326d01a14cf782c17fd609787d787c69e9b"
+    },
+    {
+      "path": "data/style_library/06-friendly-farm-mascot-host/images/f2_host_character.png",
+      "bytes": 1586763,
+      "sha256": "155741d52cc545d77e5b4a1f8524d71d6f4e95a1af51e3566223b9e14ed5c5cc"
+    },
+    {
+      "path": "data/style_library/06-friendly-farm-mascot-host/images/f3_animal_companion.png",
+      "bytes": 1621501,
+      "sha256": "bf8a667acf96f7779591846b0e027194101ef987873cbea343f8e11523feac9c"
+    },
+    {
+      "path": "data/style_library/06-friendly-farm-mascot-host/images/f4_farm_live_studio.png",
+      "bytes": 1604206,
+      "sha256": "dc8a59fead753db0855866ee1399791c3204a00f184e5acd7cf9a6cdc7e5b245"
+    },
+    {
+      "path": "data/style_library/06-friendly-farm-mascot-host/prompts/f1_cover_card.txt",
+      "bytes": 1061,
+      "sha256": "39cc367a403c9f695164576ab00036c3f06182ba1b6ff5526588bd1ff9c9e0f7"
+    },
+    {
+      "path": "data/style_library/06-friendly-farm-mascot-host/prompts/f2_host_character.txt",
+      "bytes": 1016,
+      "sha256": "97b472dc558b1c5b7e59f968b51012a217ed133b9fd3f9da89ce12b00f17ab48"
+    },
+    {
+      "path": "data/style_library/06-friendly-farm-mascot-host/prompts/f3_animal_companion.txt",
+      "bytes": 996,
+      "sha256": "9138797ddf743f12a39517c29ea52949539d9c6b4ce51aacd4c7dab23a7a7f70"
+    },
+    {
+      "path": "data/style_library/06-friendly-farm-mascot-host/prompts/f4_farm_live_studio.txt",
+      "bytes": 1047,
+      "sha256": "060f470125600674457e0dcdd2d6cad273f8d0ca8b4dae3b5926d53f9fa5cb2c"
+    },
+    {
+      "path": "data/style_library/06-friendly-farm-mascot-host/style-manifest.json",
+      "bytes": 1793,
+      "sha256": "edf626fea387863bd2d9541d80e4cbbe89d840e9f027cb23821fdab81433b04f"
+    },
+    {
+      "path": "data/style_library/07-realistic-studio-pet-host/images/g1_cover_card.png",
+      "bytes": 2494928,
+      "sha256": "0a2462432726f8728eeb63306fe67f04237772466c7e3278c130db2ae8071a99"
+    },
+    {
+      "path": "data/style_library/07-realistic-studio-pet-host/images/g2_cat_host.png",
+      "bytes": 1385000,
+      "sha256": "dd924325f41450f4c7cc2b6586b3c4a55ae57e13e860b08dfffd26712c49b267"
+    },
+    {
+      "path": "data/style_library/07-realistic-studio-pet-host/images/g3_dog_host.png",
+      "bytes": 1445522,
+      "sha256": "344a3a41f6c278c9457cea867ac681b430063adb12ab6072c898609967fd954e"
+    },
+    {
+      "path": "data/style_library/07-realistic-studio-pet-host/images/g4_duo_explainer.png",
+      "bytes": 1508382,
+      "sha256": "04b92ac0f54c25ce988eccf6cc26f79db49d5e9d28f7c5e184cf2b9c5827d078"
+    },
+    {
+      "path": "data/style_library/07-realistic-studio-pet-host/images/g5_expression_board.png",
+      "bytes": 1743022,
+      "sha256": "273019310db3515648ca11b5d1d268beb7eb7a64d8e2ea7e4b8d801dae93b936"
+    },
+    {
+      "path": "data/style_library/07-realistic-studio-pet-host/prompts/g1_cover_card.txt",
+      "bytes": 954,
+      "sha256": "430395da7b122dda9765c7c2cf88ccf57174392df45fe2f947ecc066e8a3c1c7"
+    },
+    {
+      "path": "data/style_library/07-realistic-studio-pet-host/prompts/g2_cat_host.txt",
+      "bytes": 924,
+      "sha256": "faa7054c0500cd55c6041d2d0b87e713d98ec9440f8e54c9b3faa4025a8938cd"
+    },
+    {
+      "path": "data/style_library/07-realistic-studio-pet-host/prompts/g3_dog_host.txt",
+      "bytes": 946,
+      "sha256": "86325a3df7d3d54d7d091a816f01433e0ea4427107f5722f3547ce58056aed44"
+    },
+    {
+      "path": "data/style_library/07-realistic-studio-pet-host/prompts/g4_duo_explainer.txt",
+      "bytes": 966,
+      "sha256": "ae6b55fff2eff70d2f71b7eddb63cf3b6c5fe085ac671857d5f87714e5885e08"
+    },
+    {
+      "path": "data/style_library/07-realistic-studio-pet-host/prompts/g5_expression_board.txt",
+      "bytes": 962,
+      "sha256": "48b779d1a2b687753b8a20ec003f467cedf181a9c4bae0c434a79fce4051825f"
+    },
+    {
+      "path": "data/style_library/07-realistic-studio-pet-host/style-manifest.json",
+      "bytes": 1965,
+      "sha256": "a344d73041cb2eeb21550e79cdcedc6249cc5daa9a037abc44ace45a9c50d731"
+    },
+    {
+      "path": "data/style_library/08-luxe-feline-lifestyle-host/images/h1_cover_card.png",
+      "bytes": 2096324,
+      "sha256": "67f7f7ef3ad6f360e2ffdc0cc0a50106bfc714e65eaff5f315d60f78eaece8c2"
+    },
+    {
+      "path": "data/style_library/08-luxe-feline-lifestyle-host/images/h2_living_room_host.png",
+      "bytes": 1493220,
+      "sha256": "18a7c9559eeab580b9ec06a329de4c1ab3e437f3a542b71586dd075cbde9a316"
+    },
+    {
+      "path": "data/style_library/08-luxe-feline-lifestyle-host/images/h3_vanity_explainer.png",
+      "bytes": 1497204,
+      "sha256": "61f9b16578617e72535c80dc93fff17e38c44c35d5dea6eb7b6e3c9d0ecfa5f8"
+    },
+    {
+      "path": "data/style_library/08-luxe-feline-lifestyle-host/images/h4_pose_board.png",
+      "bytes": 1624684,
+      "sha256": "13342bb9727b2fdfa6aa1c7c3b08e1a8477019a60923dfcb8e7b79af1057c7a7"
+    },
+    {
+      "path": "data/style_library/08-luxe-feline-lifestyle-host/prompts/h1_cover_card.txt",
+      "bytes": 975,
+      "sha256": "746122949d58d87d8feb360143fa7153cf4df8a3013b69b76b1def24b1d750b5"
+    },
+    {
+      "path": "data/style_library/08-luxe-feline-lifestyle-host/prompts/h2_living_room_host.txt",
+      "bytes": 917,
+      "sha256": "af4c7541b57de820ed753a5197dfcf5a7046209717acdadbdbd4bc813cd2838d"
+    },
+    {
+      "path": "data/style_library/08-luxe-feline-lifestyle-host/prompts/h3_vanity_explainer.txt",
+      "bytes": 930,
+      "sha256": "78333ada7f8b29a337efa4b78f93b9d956bb72753488603ec4b6823d1f3a7c32"
+    },
+    {
+      "path": "data/style_library/08-luxe-feline-lifestyle-host/prompts/h4_pose_board.txt",
+      "bytes": 934,
+      "sha256": "b71f4074b5c364d35da8c0aa13118f7fd1e0e06242ec9705619c8019880eee9a"
+    },
+    {
+      "path": "data/style_library/08-luxe-feline-lifestyle-host/style-manifest.json",
+      "bytes": 1682,
+      "sha256": "2992d6106156d6d8575ebe322c8aac745cad8bea05297632d819d47f789655c6"
+    },
+    {
+      "path": "data/style_library/09-sunny-canine-outdoor-gear-host/images/i1_cover_card.png",
+      "bytes": 2855141,
+      "sha256": "392da103d0678f7cbf48eadbf829c689f7468e5e88e95e8c690b0fb5316c59be"
+    },
+    {
+      "path": "data/style_library/09-sunny-canine-outdoor-gear-host/images/i2_outdoor_gear_host.png",
+      "bytes": 1836166,
+      "sha256": "37fc3e7392de3eaa7af62800a8fb065823b98ee91b93def261f444db930b74c5"
+    },
+    {
+      "path": "data/style_library/09-sunny-canine-outdoor-gear-host/images/i3_sunny_action.png",
+      "bytes": 1788749,
+      "sha256": "ecb0573c33ec607198a03d4e377c324f1a25e5c214c63c9f5614cdaaac2eca75"
+    },
+    {
+      "path": "data/style_library/09-sunny-canine-outdoor-gear-host/images/i4_pose_board.png",
+      "bytes": 2008150,
+      "sha256": "18382e97a7d6d254be15aa2ee6fe2e2b2a6ad79caed5803f6a2b253df583c2b5"
+    },
+    {
+      "path": "data/style_library/09-sunny-canine-outdoor-gear-host/prompts/i1_cover_card.txt",
+      "bytes": 977,
+      "sha256": "b8165b166d039e5641dd3bedc45327579e06d187b60555814790b7aac30bab13"
+    },
+    {
+      "path": "data/style_library/09-sunny-canine-outdoor-gear-host/prompts/i2_outdoor_gear_host.txt",
+      "bytes": 921,
+      "sha256": "e1eacf9704e71e090eb6acd07a4b55cf98daa87fde4233ecb8209ccec1105c5f"
+    },
+    {
+      "path": "data/style_library/09-sunny-canine-outdoor-gear-host/prompts/i3_sunny_action.txt",
+      "bytes": 924,
+      "sha256": "e07268d08ae03ed7c259e0ad7c30d260311394faaa55eaa8cfc44afaa1a36bd7"
+    },
+    {
+      "path": "data/style_library/09-sunny-canine-outdoor-gear-host/prompts/i4_pose_board.txt",
+      "bytes": 944,
+      "sha256": "cdd3b56321d96ea5dc135c84defa61ca11de6bc312c5dbbeb3b43542c0d75bf0"
+    },
+    {
+      "path": "data/style_library/09-sunny-canine-outdoor-gear-host/style-manifest.json",
+      "bytes": 1674,
+      "sha256": "0ad175da0b8ec99e4ebe0161f5789a07d20e45160d9a9099cba929c1988c738f"
+    },
+    {
+      "path": "data/style_library/10-global-studio-product-host/images/j1_cover_card.png",
+      "bytes": 2123707,
+      "sha256": "0f9280ec365b009dd71f36eaa1248fe581faf2766b251b707dc08b4873e17aa6"
+    },
+    {
+      "path": "data/style_library/10-global-studio-product-host/images/j2_female_host.png",
+      "bytes": 1295099,
+      "sha256": "18148cefc742e176200d68289625c596d779854c69664e5f4b2283ddedf72369"
+    },
+    {
+      "path": "data/style_library/10-global-studio-product-host/images/j3_male_host.png",
+      "bytes": 1315409,
+      "sha256": "4a759a16ca48fb41a6ee1cccfc035ca3d30dc8996c99744ee25bd841dc49861b"
+    },
+    {
+      "path": "data/style_library/10-global-studio-product-host/images/j4_seated_explainer.png",
+      "bytes": 1261810,
+      "sha256": "c9cdaf929663a62e7665ffda9acc120f31bfc55ed40f4d5de9a94ec493a10fdc"
+    },
+    {
+      "path": "data/style_library/10-global-studio-product-host/images/j5_gesture_board.png",
+      "bytes": 1425080,
+      "sha256": "0e0dfebe38c3fdd39aa4c9b59b7559f72445ea74cd09b0be6d5987efe89148e3"
+    },
+    {
+      "path": "data/style_library/10-global-studio-product-host/prompts/j1_cover_card.txt",
+      "bytes": 1011,
+      "sha256": "8659566b753a87db94a439db7473be97bca18f04c60412e5ca95376ec6e7c8f1"
+    },
+    {
+      "path": "data/style_library/10-global-studio-product-host/prompts/j2_female_host.txt",
+      "bytes": 961,
+      "sha256": "5e906bf6b0726a3f9a4330de1b56f7ca5cc93d58e605e53495984a8900fc74e7"
+    },
+    {
+      "path": "data/style_library/10-global-studio-product-host/prompts/j3_male_host.txt",
+      "bytes": 977,
+      "sha256": "acd185f0bda08566980539d6ad20841ee261c6649f4a45ba3e6884541386b3d3"
+    },
+    {
+      "path": "data/style_library/10-global-studio-product-host/prompts/j4_seated_explainer.txt",
+      "bytes": 954,
+      "sha256": "88e0e7f9ce4b3959a5c1b034d9942c3040883a2b06db670c7de70422b2116de1"
+    },
+    {
+      "path": "data/style_library/10-global-studio-product-host/prompts/j5_gesture_board.txt",
+      "bytes": 979,
+      "sha256": "beb4ddf6afae5830c7d86952dd084939694c2a1cbd3b577ccf7cd96a28a470db"
+    },
+    {
+      "path": "data/style_library/10-global-studio-product-host/style-manifest.json",
+      "bytes": 1991,
+      "sha256": "4e62f81a08bbcdb2881a3a7405ca69e4be9c460e4c845f679e86cc0e294cbc03"
+    },
+    {
+      "path": "data/style_library/11-soft-lifestyle-beauty-advisor/images/k1_cover_card.png",
+      "bytes": 2085729,
+      "sha256": "0aa6d039b4d8dc2c6c10c8da6b1a53a0250a6dd77081751661bffd027255bd22"
+    },
+    {
+      "path": "data/style_library/11-soft-lifestyle-beauty-advisor/images/k2_living_room_advisor.png",
+      "bytes": 1557431,
+      "sha256": "8241754f3bd7f8c3320ee8ef0418b2b26ef1d9b39b8a5e49f4fa080ee9f31c19"
+    },
+    {
+      "path": "data/style_library/11-soft-lifestyle-beauty-advisor/images/k3_beauty_fragrance_explainer.png",
+      "bytes": 1437110,
+      "sha256": "86dd5ffd8eafb3c9a08b3b61ed36ae4960a34692fd69e7b44fd28491d419b92c"
+    },
+    {
+      "path": "data/style_library/11-soft-lifestyle-beauty-advisor/images/k4_seated_explainer.png",
+      "bytes": 1449606,
+      "sha256": "db7290665c081680ec8581e755396c1be7899097c7f3dfd9d1258a9e3a9758db"
+    },
+    {
+      "path": "data/style_library/11-soft-lifestyle-beauty-advisor/prompts/k1_cover_card.txt",
+      "bytes": 1020,
+      "sha256": "6116a3c161407fa82a0e431b71b6d0af31b7004614105894884ff1341524e0b3"
+    },
+    {
+      "path": "data/style_library/11-soft-lifestyle-beauty-advisor/prompts/k2_living_room_advisor.txt",
+      "bytes": 949,
+      "sha256": "762a054948a70b5995ece2a095b9c20f87badc9a18c5a5df3cda751590372c5d"
+    },
+    {
+      "path": "data/style_library/11-soft-lifestyle-beauty-advisor/prompts/k3_beauty_fragrance_explainer.txt",
+      "bytes": 965,
+      "sha256": "4aa8e11affcdf2a7c5abb18d74ea1c04a23d856fa6c3fafe71cabe7ea87eba25"
+    },
+    {
+      "path": "data/style_library/11-soft-lifestyle-beauty-advisor/prompts/k4_seated_explainer.txt",
+      "bytes": 946,
+      "sha256": "a469cf5cba4f67e8d267e30fd31990b7726359f8504c9e5906d6711011ac0d1f"
+    },
+    {
+      "path": "data/style_library/11-soft-lifestyle-beauty-advisor/style-manifest.json",
+      "bytes": 1767,
+      "sha256": "aae20b6e5b65de107c20b2a79954b2383c4b428af4b311057c12086c69271c1d"
+    },
+    {
+      "path": "data/style_library/12-precision-tech-home-expert/images/l1_cover_card.png",
+      "bytes": 1983397,
+      "sha256": "d5a41c6c2393a3d0581aaef8afdb7223817f9315460e234dd883a114f90f3ba4"
+    },
+    {
+      "path": "data/style_library/12-precision-tech-home-expert/images/l2_appliance_explainer.png",
+      "bytes": 1400193,
+      "sha256": "253189b41f1a8ebf8d3c39518bbea7d80f9b35cccdb985a648d29720391422f5"
+    },
+    {
+      "path": "data/style_library/12-precision-tech-home-expert/images/l3_feature_explainer.png",
+      "bytes": 1327280,
+      "sha256": "3615df08854010737f9e1d7cf4e12aee2b73295d59c2cae205fec35b2bb67d76"
+    },
+    {
+      "path": "data/style_library/12-precision-tech-home-expert/images/l4_seated_expert.png",
+      "bytes": 1278994,
+      "sha256": "406183abfcd27197887c74693e2422a86116460cf9528747d5938dae4727cc88"
+    },
+    {
+      "path": "data/style_library/12-precision-tech-home-expert/prompts/l1_cover_card.txt",
+      "bytes": 1083,
+      "sha256": "a29a8ac114ba212b96b3fe449fbcbb9ffc2a6cbba7b6235f34bae582e52cd916"
+    },
+    {
+      "path": "data/style_library/12-precision-tech-home-expert/prompts/l2_appliance_explainer.txt",
+      "bytes": 986,
+      "sha256": "ddb8c4c659a926ab242b09fdf752e7bdfcba3af851408e1ba6bea2fd916af839"
+    },
+    {
+      "path": "data/style_library/12-precision-tech-home-expert/prompts/l3_feature_explainer.txt",
+      "bytes": 977,
+      "sha256": "fd717aa2b735d238e4c44a02313c20625db59b2b1f99f3da407b66beeb9df086"
+    },
+    {
+      "path": "data/style_library/12-precision-tech-home-expert/prompts/l4_seated_expert.txt",
+      "bytes": 1015,
+      "sha256": "4d18b10030078b8d97d46937241bcc5558d1b7dff3cd91f16228a45b10cbade1"
+    },
+    {
+      "path": "data/style_library/12-precision-tech-home-expert/style-manifest.json",
+      "bytes": 1706,
+      "sha256": "50e3e8510f94182251755efd085d7f261dcd875acefa316c12f2deefefec73b1"
+    },
+    {
+      "path": "data/style_library/manifest.json",
+      "bytes": 4337,
+      "sha256": "bd5fc4986c6a1b9e73ecd268c4dcdbbb94df70fbf2704cc0c15d6c61d0ad4f7e"
+    },
+    {
+      "path": "server/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "server/agents/__init__.py",
+      "bytes": 1836,
+      "sha256": "b6f11ed89e3059f4df7293e2f3f8ec48e3c2ebb404ea006d3e906fabef163623"
+    },
+    {
+      "path": "server/asset_bus.py",
+      "bytes": 1790,
+      "sha256": "19afc398b879f9d9ab19f0129804705235a441e775a6766f1fba0141136081b6"
+    },
+    {
+      "path": "server/cases.py",
+      "bytes": 14962,
+      "sha256": "f778fe816e79ad90019c352421efe0f791fcc31ab59eb3e40e6a37c6ad9f2d4f"
+    },
+    {
+      "path": "server/catalog_service.py",
+      "bytes": 3573,
+      "sha256": "213eb1df89dd436747dbc8fda9b949022732b3f338c26c8fbf55d153e62ea55a"
+    },
+    {
+      "path": "server/config.py",
+      "bytes": 22235,
+      "sha256": "751d74f49ace5a9e344263bfa90251497a1a8af774596d9c880e654a8ebc1456"
+    },
+    {
+      "path": "server/copy_bank.py",
+      "bytes": 3965,
+      "sha256": "fa9179a1d5b95d5cdefed083558c7025f8450e05e0ab25bcf9c0c6ce3c2c9481"
+    },
+    {
+      "path": "server/image_gen.py",
+      "bytes": 8905,
+      "sha256": "14e1b8ea37eb44b4268a1898633708a7ecaa2bab20929f5432ffc296fe6fb6b1"
+    },
+    {
+      "path": "server/image_worker.py",
+      "bytes": 1193,
+      "sha256": "5f33c03e92509bc08317e0dd00e087cec72a7bd6e5ae98762c5e8a789c8f507e"
+    },
+    {
+      "path": "server/llm_gpt55.py",
+      "bytes": 10405,
+      "sha256": "823353971dc9895b8a6e4dcc80def4182d12146702b3d81794a6273040f54256"
+    },
+    {
+      "path": "server/main.py",
+      "bytes": 7263,
+      "sha256": "29bd3fbeaa2da26f7f3530b9f4a1b8a7efed04c272d929647d1faa8dfb209d7c"
+    },
+    {
+      "path": "server/manifest.py",
+      "bytes": 1701,
+      "sha256": "fa35ab6fb13ba85169751493fb6f6608382bf23dade1b4fe520e3ad0bec50c85"
+    },
+    {
+      "path": "server/orchestrator.py",
+      "bytes": 94354,
+      "sha256": "87f65785503176c833bfbb1efa73c35e57ce2de4c202cbad1617ff03d69dca0f"
+    },
+    {
+      "path": "server/plate_service.py",
+      "bytes": 9205,
+      "sha256": "b744984c24ce3bde0570061b99de1d7e0c7511778c9107af6cd2398461165e54"
+    },
+    {
+      "path": "server/rightapi_client.py",
+      "bytes": 4107,
+      "sha256": "4525b069da2cfdda71da344c7fa6073accf23b0f43a2321d9abf8b5a02ea67e7"
+    },
+    {
+      "path": "server/style_library_service.py",
+      "bytes": 8765,
+      "sha256": "dce11f40aabc4ce6c776990e600c36e68d06c3c3b52f1b3a4c69d2a8698c52af"
+    },
+    {
+      "path": "server/upload_service.py",
+      "bytes": 4441,
+      "sha256": "22b712ce7ca0cb34a10619885314c59d0fc9bec695fbc8f0ac1ce488b791e914"
+    },
+    {
+      "path": "server/video_service.py",
+      "bytes": 25370,
+      "sha256": "9588491c45e50d2b36134962b6954f78db7951d4fb6837bb5e09ee463aaaa3a9"
+    },
+    {
+      "path": "server/vision_service.py",
+      "bytes": 5177,
+      "sha256": "0c444246c2ceec88a2818adefd17ffe282b3de4d38de075d9a021805c58b2fd5"
+    },
+    {
+      "path": "server/voice_service.py",
+      "bytes": 14726,
+      "sha256": "f95f0292b8a715ac11aa5db7c222e9378440ed24a46cbdc07334f8243f8570d9"
+    },
+    {
+      "path": "static/app.js",
+      "bytes": 87257,
+      "sha256": "e5b3512b2c5f6eccba83797b8eb1bb82e4e309761fda2ea48219cdda445efad9"
+    },
+    {
+      "path": "static/assets/flame-icon.png",
+      "bytes": 10050,
+      "sha256": "b22e1a9eb5905c254e3d8d7b8fb8f887a64023184f4f00f307f05e868fef6f2b"
+    },
+    {
+      "path": "static/assets/mode_samples/sample_product.png",
+      "bytes": 1386151,
+      "sha256": "d80f2a36cd498af190ad3e048095d4a161e7b6f5158c405090e0adcd5d44f311"
+    },
+    {
+      "path": "static/assets/mode_samples/sample_reference.png",
+      "bytes": 1604714,
+      "sha256": "643ed7f6325a36166422e9fc328eb1f3729a0481115475ab49c89a3e46db3334"
+    },
+    {
+      "path": "static/assets/skill_icons/character.png",
+      "bytes": 1276422,
+      "sha256": "242ebd4122f2479c71d17fb319a6c9ad48a7dfabefdd265d0607635907a5e8e7"
+    },
+    {
+      "path": "static/assets/skill_icons/plate.png",
+      "bytes": 1356802,
+      "sha256": "b4e8cf130da67baf10710af5fd2a7b3dc393f4f030a9daa139039bc0a8787fd5"
+    },
+    {
+      "path": "static/assets/skill_icons/video.png",
+      "bytes": 1194854,
+      "sha256": "cbd46fa87adbfc2480c7538b7bf26b2f428ee53f75e9abfd783d9002de22c1f7"
+    },
+    {
+      "path": "static/assets/skill_icons/voice.png",
+      "bytes": 1462605,
+      "sha256": "7897f030b6f28e24293e1914cb77dc039895ea769e4edfd1b7b0351663362905"
+    },
+    {
+      "path": "static/copy-gpt55.json",
+      "bytes": 2775,
+      "sha256": "361356dd04bcf2ee19ae3a1dc5b77c2783ce821dddece539737aa88ece6bedd6"
+    },
+    {
+      "path": "static/copy-styles.json",
+      "bytes": 594,
+      "sha256": "c8ff495051a452de4b7c9d1bf574718c9aa21c41bab9a68fe1455370447ed34c"
+    },
+    {
+      "path": "static/index.html",
+      "bytes": 17670,
+      "sha256": "58bab91d0f0d3463bd4152b2360bb482390dbfdb02e4ee996996d45c87c02354"
+    },
+    {
+      "path": "static/styles.css",
+      "bytes": 60833,
+      "sha256": "fd8614396b18ae8209660707b452c68ea219a1eff1d42d0318b60fb8293a1d84"
+    },
+    {
+      "path": "sessions/.gitkeep",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": ".env",
+      "bytes": 113,
+      "sha256": "2f86802cead6121a82bd0932a4e8b1eaeb319cae885bf678b829a6352301ce95"
+    },
+    {
+      "path": "wheels/annotated_doc-0.0.5-py3-none-any.whl",
+      "bytes": 5302,
+      "sha256": "117bac03a25ede5df5440e855b32d556049ca169ead221505badf432fed4b101"
+    },
+    {
+      "path": "wheels/annotated_types-0.7.0-py3-none-any.whl",
+      "bytes": 13643,
+      "sha256": "1f02e8b43a8fbbc3f3e0d4f0f4bfc8131bcb4eebe8849b8e5c773f3a1c582a53"
+    },
+    {
+      "path": "wheels/anyio-4.12.1-py3-none-any.whl",
+      "bytes": 113592,
+      "sha256": "d405828884fc140aa80a3c667b8beed277f1dfedec42ba031bd6ac3db606ab6c"
+    },
+    {
+      "path": "wheels/click-8.1.8-py3-none-any.whl",
+      "bytes": 98188,
+      "sha256": "63c132bbbed01578a06712a2d1f497bb62d9c1c0d329b7903a866228027263b2"
+    },
+    {
+      "path": "wheels/exceptiongroup-1.3.1-py3-none-any.whl",
+      "bytes": 16740,
+      "sha256": "a7a39a3bd276781e98394987d3a5701d0c4edffb633bb7a5144577f82c773598"
+    },
+    {
+      "path": "wheels/fastapi-0.128.8-py3-none-any.whl",
+      "bytes": 103630,
+      "sha256": "5618f492d0fe973a778f8fec97723f598aa9deee495040a8d51aaf3cf123ecf1"
+    },
+    {
+      "path": "wheels/h11-0.16.0-py3-none-any.whl",
+      "bytes": 37515,
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+    },
+    {
+      "path": "wheels/idna-3.18-py3-none-any.whl",
+      "bytes": 65455,
+      "sha256": "7f952cbe720b688055e3f87de14f5c3e5fdaa8bc3928985c4077ca689de849a2"
+    },
+    {
+      "path": "wheels/pillow-11.3.0-cp39-cp39-macosx_11_0_arm64.whl",
+      "bytes": 4686522,
+      "sha256": "7aee118e30a4cf54fdd873bd3a29de51e29105ab11f9aad8c32123f58c8f8081"
+    },
+    {
+      "path": "wheels/pydantic-2.13.4-py3-none-any.whl",
+      "bytes": 472262,
+      "sha256": "45a282cde31d808236fd7ea9d919b128653c8b38b393d1c4ab335c62924d9aba"
+    },
+    {
+      "path": "wheels/pydantic_core-2.46.4-cp39-cp39-macosx_11_0_arm64.whl",
+      "bytes": 1957976,
+      "sha256": "9f444c499b3eefd3a92e348059471ea0c3a6e303d9c1cec09fa748fd9f895201"
+    },
+    {
+      "path": "wheels/python_dotenv-1.2.1-py3-none-any.whl",
+      "bytes": 21230,
+      "sha256": "b81ee9561e9ca4004139c6cbba3a238c32b03e4894671e181b671e8cb8425d61"
+    },
+    {
+      "path": "wheels/python_multipart-0.0.20-py3-none-any.whl",
+      "bytes": 24546,
+      "sha256": "8a62d3a8335e06589fe01f2a3e178cdcc632f3fbe0d492ad9ee0ec35aab1f104"
+    },
+    {
+      "path": "wheels/starlette-0.49.3-py3-none-any.whl",
+      "bytes": 74340,
+      "sha256": "b579b99715fdc2980cf88c8ec96d3bf1ce16f5a8051a7c2b84ef9b1cdecaea2f"
+    },
+    {
+      "path": "wheels/typing_extensions-4.16.0-py3-none-any.whl",
+      "bytes": 45571,
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+    },
+    {
+      "path": "wheels/typing_inspection-0.4.2-py3-none-any.whl",
+      "bytes": 14611,
+      "sha256": "4ed1cacbdc298c220f1bd249ed5287caa16f34d44ef4e9c3d0cbad5b521545e7"
+    },
+    {
+      "path": "wheels/uvicorn-0.39.0-py3-none-any.whl",
+      "bytes": 68491,
+      "sha256": "7beec21bd2693562b386285b188a7963b06853c0d006302b3e4cfed950c9929a"
+    }
+  ],
+  "runtime_data_excluded": true,
+  "wheels_included": true,
+  "project_env_included": true
+}

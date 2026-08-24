@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic non-celebrity female digital product presenter, seated warm gray studio DNA, soft commercial softbox lighting, minimal logo-free clothes, neutral unbranded product demo, social-commerce style library quality.
+
+Create a square image of a non-celebrity female presenter seated on a simple stool in a seamless gray studio, wearing a plain beige top and neutral trousers with no logos. She makes a natural open-hand gesture toward a blank unbranded product box on a small pedestal, smiling professionally at camera. Use clean shadows, realistic skin, modern e-commerce composition.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, brand marks on clothing, readable packaging, heavy glam styling, distorted hands, extra fingers, unnatural skin, duplicated face, cluttered studio, low-quality artifacts.
+
+Aspect ratio: 1:1. Output exactly that composition.

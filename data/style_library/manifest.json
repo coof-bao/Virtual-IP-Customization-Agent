@@ -1,0 +1,157 @@
+{
+  "title": "IP玩偶形象定制 · 风格库",
+  "model": "gpt-image-2",
+  "prompt_model": "openai/gpt-5.5",
+  "updated_at": "2026-07-14T04:26:24.711337+00:00",
+  "delivery": "recommended-26-complete",
+  "style_count": 12,
+  "total_images": 53,
+  "planned_images": 53,
+  "groups": [
+    "IP玩偶 / 角色玩具",
+    "写实宠物数字主播",
+    "仿真人数字讲解官"
+  ],
+  "pending_optional": [
+    {
+      "id": "13",
+      "slug": "clean-commerce-realistic-pet-ambassador",
+      "name_cn": "白底电商拟真宠物代言",
+      "planned_count": 4
+    }
+  ],
+  "styles": [
+    {
+      "id": "01",
+      "slug": "plush-commercial-ip-photo",
+      "name_cn": "商业绒毛 IP 摄影",
+      "priority": "P0",
+      "group": "IP玩偶 / 角色玩具",
+      "folder": "01-plush-commercial-ip-photo",
+      "image_count": 5,
+      "planned_count": 5,
+      "status": "ready"
+    },
+    {
+      "id": "02",
+      "slug": "chibi-designer-art-doll",
+      "name_cn": "潮玩盲盒 Chibi 艺术娃",
+      "priority": "P0",
+      "group": "IP玩偶 / 角色玩具",
+      "folder": "02-chibi-designer-art-doll",
+      "image_count": 5,
+      "planned_count": 5,
+      "status": "ready"
+    },
+    {
+      "id": "03",
+      "slug": "grimdark-sci-fi-collectible",
+      "name_cn": "暗黑科幻兵人收藏摄影",
+      "priority": "P0",
+      "group": "IP玩偶 / 角色玩具",
+      "folder": "03-grimdark-sci-fi-collectible",
+      "image_count": 5,
+      "planned_count": 5,
+      "status": "ready"
+    },
+    {
+      "id": "04",
+      "slug": "neo-art-monster-character",
+      "name_cn": "艺潮怪物角色板",
+      "priority": "P1",
+      "group": "IP玩偶 / 角色玩具",
+      "folder": "04-neo-art-monster-character",
+      "image_count": 4,
+      "planned_count": 4,
+      "status": "ready"
+    },
+    {
+      "id": "05",
+      "slug": "handmade-stopmotion-textile",
+      "name_cn": "手作织物定格玩偶",
+      "priority": "P1",
+      "group": "IP玩偶 / 角色玩具",
+      "folder": "05-handmade-stopmotion-textile",
+      "image_count": 4,
+      "planned_count": 4,
+      "status": "ready"
+    },
+    {
+      "id": "06",
+      "slug": "friendly-farm-mascot-host",
+      "name_cn": "农场亲和吉祥物主播",
+      "priority": "P1",
+      "group": "IP玩偶 / 角色玩具",
+      "folder": "06-friendly-farm-mascot-host",
+      "image_count": 4,
+      "planned_count": 4,
+      "status": "ready"
+    },
+    {
+      "id": "07",
+      "slug": "realistic-studio-pet-host",
+      "name_cn": "灰棚写实猫狗数字主播",
+      "priority": "P0",
+      "group": "写实宠物数字主播",
+      "folder": "07-realistic-studio-pet-host",
+      "image_count": 5,
+      "planned_count": 5,
+      "status": "ready"
+    },
+    {
+      "id": "08",
+      "slug": "luxe-feline-lifestyle-host",
+      "name_cn": "轻奢猫系生活方式主播",
+      "priority": "P0",
+      "group": "写实宠物数字主播",
+      "folder": "08-luxe-feline-lifestyle-host",
+      "image_count": 4,
+      "planned_count": 4,
+      "status": "ready"
+    },
+    {
+      "id": "09",
+      "slug": "sunny-canine-outdoor-gear-host",
+      "name_cn": "阳光犬系户外装备主播",
+      "priority": "P0",
+      "group": "写实宠物数字主播",
+      "folder": "09-sunny-canine-outdoor-gear-host",
+      "image_count": 4,
+      "planned_count": 4,
+      "status": "ready"
+    },
+    {
+      "id": "10",
+      "slug": "global-studio-product-host",
+      "name_cn": "全球中性讲解官",
+      "priority": "P0",
+      "group": "仿真人数字讲解官",
+      "folder": "10-global-studio-product-host",
+      "image_count": 5,
+      "planned_count": 5,
+      "status": "ready"
+    },
+    {
+      "id": "11",
+      "slug": "soft-lifestyle-beauty-advisor",
+      "name_cn": "柔和生活美学顾问",
+      "priority": "P0",
+      "group": "仿真人数字讲解官",
+      "folder": "11-soft-lifestyle-beauty-advisor",
+      "image_count": 4,
+      "planned_count": 4,
+      "status": "ready"
+    },
+    {
+      "id": "12",
+      "slug": "precision-tech-home-expert",
+      "name_cn": "理性科技家电专家",
+      "priority": "P1",
+      "group": "仿真人数字讲解官",
+      "folder": "12-precision-tech-home-expert",
+      "image_count": 4,
+      "planned_count": 4,
+      "status": "ready"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: Neo art-toy monster character style, expressive creature design, gallery collectible energy, bold silhouette, tactile fur or sculptural surface, vivid accent color, slightly weird but charming expression, clean art direction, hybrid 2D concept art and premium 3D toy rendering, strong personality without horror gore.
+
+Create a 1:1 square character expression and action board for a neutral demo art-toy monster. Show the same red-orange fuzzy cat-like monster in six small poses on a clean white background: happy wave, angry stomp, sleepy slump, surprised jump, proud pose, and confused tilt. Keep the silhouette, colors, eyes, fur texture, paws, and tiny fangs consistent across all poses. Present it like a professional IP character board, but without any text labels.
+
+Negative constraints: no watermark, no logo, no UI chrome, no text overlays, no brand names, no trademarked characters, no inconsistent character identity, no horror gore, no sketchy unfinished lines, no messy layout.
+
+Aspect ratio: 1:1. Output exactly that composition.

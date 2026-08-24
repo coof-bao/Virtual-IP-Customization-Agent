@@ -1,0 +1,79 @@
+{
+  "id": "01",
+  "slug": "plush-commercial-ip-photo",
+  "name_cn": "商业绒毛 IP 摄影",
+  "priority": "P0",
+  "tags": [
+    "绒毛玩偶",
+    "棚拍摄影",
+    "带货主播"
+  ],
+  "image_count": 5,
+  "images": [
+    {
+      "code": "A1",
+      "slot_cn": "封面卡",
+      "slot": "cover_card",
+      "aspect": "3:4",
+      "size": "1023x1364",
+      "filename": "a1_cover_card.png",
+      "rel_path": "images/a1_cover_card.png",
+      "prompt_file": "prompts/a1_cover_card.txt",
+      "status": "ready",
+      "bytes": 1834990
+    },
+    {
+      "code": "A2",
+      "slot_cn": "角色应用",
+      "slot": "character",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "a2_character.png",
+      "rel_path": "images/a2_character.png",
+      "prompt_file": "prompts/a2_character.txt",
+      "status": "ready",
+      "bytes": 1301658
+    },
+    {
+      "code": "A3",
+      "slot_cn": "宠物应用",
+      "slot": "pet",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "a3_pet.png",
+      "rel_path": "images/a3_pet.png",
+      "prompt_file": "prompts/a3_pet.txt",
+      "status": "ready",
+      "bytes": 1389798
+    },
+    {
+      "code": "A4",
+      "slot_cn": "室内直播角",
+      "slot": "live_corner",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "a4_live_corner.png",
+      "rel_path": "images/a4_live_corner.png",
+      "prompt_file": "prompts/a4_live_corner.txt",
+      "status": "ready",
+      "bytes": 1603860
+    },
+    {
+      "code": "A5",
+      "slot_cn": "商品俯视",
+      "slot": "product_flatlay",
+      "aspect": "1:1",
+      "size": "1024x1024",
+      "filename": "a5_product_flatlay.png",
+      "rel_path": "images/a5_product_flatlay.png",
+      "prompt_file": "prompts/a5_product_flatlay.txt",
+      "status": "ready",
+      "bytes": 1521011
+    }
+  ],
+  "cover": "images/a1_cover_card.png",
+  "preview": "images/a1_cover_card.png",
+  "status": "ready",
+  "ready_count": 5,
+  "description": "棚拍级绒毛质感，商用 IP 主图与带货主播形象"
+}

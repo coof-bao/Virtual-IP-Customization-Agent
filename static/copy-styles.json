@@ -1,0 +1,17 @@
+{
+  "source": "gpt-5.5-2026-04-24 · Aicolate",
+  "modal_title": "选择风格",
+  "search_placeholder": "搜索风格",
+  "tab_all": "全部",
+  "tab_mine": "我的",
+  "tab_recent": "最近",
+  "empty_mine": "暂无我的风格",
+  "empty_recent": "暂无最近使用",
+  "generating_label": "样图生成中",
+  "confirm_btn": "确认选择",
+  "selected_prefix": "已选：",
+  "flow_step_name": "从风格库选2",
+  "style_chip_prefix": "风格：",
+  "confirm_styles_hint": "请确认2个风格",
+  "modal_subtitle": "精选风格 · 按品类筛选 · 点选卡片确定视觉方向"
+}

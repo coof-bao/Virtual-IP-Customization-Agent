@@ -1,0 +1,7 @@
+STYLE LOCK / STYLE DNA: photorealistic cat and dog digital shopping hosts in a neutral gray studio, soft premium livestream lighting, realistic animal anatomy, clean unbranded product explainer setup, social-commerce style library reference.
+
+Create a square image of a realistic tabby cat and a realistic corgi seated together behind a low table, both oriented toward a blank unbranded product box and a simple product stand. The cat looks at the item while the dog looks at camera, creating a cooperative explainer moment. Use gray seamless background, warm wood accents, soft shadows, crisp product focus, no text.
+
+Negative constraints: no trademarks, logos, watermark, UI, readable text, celebrity likeness, deepfake of real people, plush toy look, chibi style, cartoon style, human hands, speech bubbles, labels, unnatural animal gestures, distorted anatomy, duplicate pets, clutter, low-quality artifacts.
+
+Aspect ratio: 1:1. Output exactly that composition.
